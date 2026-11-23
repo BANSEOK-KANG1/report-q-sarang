@@ -5,7 +5,7 @@ title_ko: Effect of Cordyceps(cordyceps) militaris(cordyceps militaris) Hot Wate
   추출물 on Immunomodulation-associated Gene Expression in Broilers, Gallus gallus.
 slug: effect-of-cordyceps-militaris-hot-water-extract--2019-32055207
 record_id: bcc3b372-edf1-48ff-bd89-089c88fc9d08
-date: '2026-11-09'
+date: '2026-11-23'
 year: 2019
 authors:
 - Yeong-Hsiang Cheng
@@ -37,7 +37,7 @@ tags:
 - cordycepin
 - evidence
 - 제왕충초
-generated: '2026-11-09'
+generated: '2026-11-23'
 visuals:
 - type: figure
   src: /research-figures/effect-of-cordyceps-militaris-hot-water-extract--2019-32055207/jpsa-56-128-g005.gif
@@ -101,7 +101,7 @@ api_meta:
     europepmc: true
     openalex: true
     crossref: true
-  fetched_at: '2026-11-09'
+  fetched_at: '2026-11-23'
 translations:
   title_ko: Effect of Cordyceps(cordyceps) militaris(cordyceps militaris) Hot Water
     추출물 on Immunomodulation-associated Gene Expression in Broilers, Gallus gallus.

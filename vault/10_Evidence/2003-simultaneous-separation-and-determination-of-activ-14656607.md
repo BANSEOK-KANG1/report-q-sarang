@@ -4,6 +4,10 @@ title: Simultaneous separation and determination of active components in Cordyce
   sinensis and Cordyceps militarris by LC/ESI-MS
 authors:
 - Lan‐Fang Huang
+- Yi‐Zeng Liang
+- Fang-Qiu Guo
+- Zhifeng Zhou
+- Ben-Mei Cheng
 year: 2003
 journal: Journal of Pharmaceutical and Biomedical Analysis
 doi: 10.1016/s0731-7085(03)00415-1

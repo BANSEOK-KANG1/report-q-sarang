@@ -1,7 +1,7 @@
 ---
 title: FDA·식약처 이름을 붙이기 전에 — 코디세핀 이야기에서 자주 생기는 오해
 slug: fda-mfds-context
-date: '2026-11-09'
+date: '2026-11-23'
 brand: 큐사랑
 product: 제왕충초 담금주
 category: education
@@ -20,7 +20,7 @@ tags:
 - cordycepin
 - 제왕충초
 - 큐사랑
-generated: '2026-11-09'
+generated: '2026-11-23'
 ---
 
 # FDA·식약처 이름을 붙이기 전에 — 코디세핀 이야기에서 자주 생기는 오해
@@ -68,8 +68,8 @@ HFF(건강기능식품)의 면역 기능 문구를 담금주 소개에 그대로
 
 아래는 성분·균류를 **연구 주제**로 다루는 학술 문헌입니다. 제품의 효능을 설명하거나 보장하는 근거가 아닙니다.
 
-- 2026 · [An Acetyl-CoA-Gated Metabolic Checkpoint Links Precursor Supply to Cordycepin Biosynthesis in Cordyceps militaris.](https://europepmc.org/article/MED/42042030)
 - 2026 · [Exploration of the potential utilization value in Cordyceps militaris substrate after industrial cultivation in terms of nutritional and pharmaceutical applications.](https://europepmc.org/article/MED/42444510)
+- 2026 · [Harnessing iron nanoparticles for scalable cordycepin and adenosine production in Cordyceps militaris.](https://europepmc.org/article/MED/42113971)
 
 
 ## 이 시리즈 이어서 읽기

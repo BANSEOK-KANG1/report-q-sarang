@@ -12,7 +12,7 @@ authors:
 - Alexandru Mihai Grumezescu
 - Alina Maria Holban
 - Yi-Ting Wang
-- Junsheng Wang
+- Jun-Sheng Wang
 - Yi‐Ping Hsiang
 - Yu-Mei Lin
 - Hsiao-Han Hsu

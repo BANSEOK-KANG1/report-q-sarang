@@ -3,7 +3,7 @@ record_id: 716c1bdf-28eb-4788-b674-e015a473218c
 title: Treatment of African Trypanosomiasis with Cordycepin and Adenosine Deaminase
   Inhibitors in a Mouse Model
 authors:
-- Martı́n E. Rottenberg
+- Martín E. Rottenberg
 - Willias Masocha
 - Marcela Ferella
 - Fabricio Petitto-Assis

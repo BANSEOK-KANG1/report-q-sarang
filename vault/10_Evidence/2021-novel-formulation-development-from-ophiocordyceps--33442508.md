@@ -15,16 +15,17 @@ journal: 3 Biotech
 doi: 10.1007/s13205-020-02536-3
 pmid: '33442508'
 url: https://pubmed.ncbi.nlm.nih.gov/33442508/
-track: comparator_sinensis
+track: compound
 compound: cordycepin
 species: Cordyceps_sinensis
 study_type: animal
 evidence_strength: C_animal
-relevance_to_product: extrapolated
+relevance_to_product: partial
 claim_category: antioxidant
 risk_flags:
 - disease_language
 - preclinical_only
+- species_mismatch
 maps_to_market: research_only
 citation_status: needs_legal_review
 priority_review: false
@@ -52,7 +53,7 @@ tags:
 - **Species:** Cordyceps_sinensis
 - **Compound:** cordycepin
 - **Claim category:** antioxidant
-- **Risk flags:** disease_language, preclinical_only
+- **Risk flags:** disease_language, preclinical_only, species_mismatch
 - **Maps to market:** research_only
 - **Citation status:** needs_legal_review
 - **DOI:** 10.1007/s13205-020-02536-3
@@ -63,7 +64,7 @@ tags:
 Ophiocordyceps sinensis (Berk.) is a fungus closely related to medicinal mushroom, which belongs to the family Ophiocordycipitaceae. It is a well-known and rich herbal source of bioactive active constituents. The medicinal mushroom has garnered worldwide attention owing to its multifarious bioactivities. This mushroom grows on the larva of ghost moths (Hepialidae) and produces fruiting bodies, which serve as a vital natural source of medicine and supplementary diets. On account of the diverse pharmacological and bioactive constituents present in O. sinensis, it has been established as a potential antioxidant, anticancer, antibacterial, anti-proliferative, anti-inflammatory agent that has been successfully used for treating several health issues, including hypoxia-related problems encountered by mountaineers, pilgrims, tourists and soldiers occurring at high-altitude regions such as acute mountain sickness (AMS), high-altitude pulmonary edema (HAPE), high-altitude cerebral edema (HACE), frostbite, chilblains, hypothermia, etc. The most important pharmacologically active compounds present in the O. sinensis include nucleobases and its derivatives (adenosine, cordycepin, 3-deoxyadenosine, AMP, GMP, UMP, guanosine, uridine), polysaccharides (mannose, glucose, galactose, rhamnose, arabinose, xylose, galactose), proteins, peptides and steroids. This article focuses on the various research endeavors undertaken to scientifically establish the medicinal properties of O. sinensis, highlighting the various principally active compounds, their pharmacological action, drug designing and development and future perspective for various health benefits.
 
 ## Relevance notes
-Comparator species / Cs-4 — do not equate to C. militaris cordycepin product
+Cordycepin-focused; verify species/form vs product
 
 ## Compliance
 - Product context: Q-Sarang 제왕충초 **liquor** (not HFF).

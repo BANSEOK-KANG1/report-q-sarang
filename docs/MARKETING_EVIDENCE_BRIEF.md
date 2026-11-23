@@ -1,6 +1,6 @@
 # Marketing Evidence Brief — 제왕충초 × 코디세핀
 
-_Generated: 2026-11-09_
+_Generated: 2026-11-23_
 
 > 제왕충초 담금주는 **주류**입니다. 아래 내용은 효능 광고 승인이 아닙니다.
 > 소비자 카피는 법무 검토 후 `citation_status=approved` + `KR_liquor_context`만 사용하세요.
@@ -12,12 +12,6 @@ _Generated: 2026-11-09_
 - “FDA 승인”, “식약처 효능 인정(담금주)”, “항암/치료/예방” 표현 금지.
 
 ## Approved liquor-context citations
-
-### 2026 — An Acetyl-CoA-Gated Metabolic Checkpoint Links Precursor Supply to Cordycepin Biosynthesis in &lt;i&gt;Cordyceps militaris&lt;/i&gt;.
-- Strength: `C_animal` | Type: `animal`
-- DOI: 10.3390/cimb48040370 | PMID: 42042030
-- Allowed: Cordycepin is a compound studied in Cordyceps militaris / Cordyceps spp.; academic literature reports related research. (Not a disease-treatment claim; not for liquor efficacy advertising.)
-- Prohibited: Do not claim treatment/prevention/cure of disease; do not claim immune boost, fatigue recovery, anticancer effect, FDA/MFDS efficacy approval for liquor.
 
 ### 2026 — Exploration of the potential utilization value in &lt;i&gt;Cordyceps militaris&lt;/i&gt; substrate after industrial cultivation in terms of nutritional and pharmaceutical applications.
 - Strength: `C_animal` | Type: `animal`
@@ -89,6 +83,11 @@ _Generated: 2026-11-09_
 
 다음 항목은 자동 우선 검수 후보입니다. 광고에 바로 쓰지 마세요.
 
+- **2027** [animal/C_animal] Effects of cordycepin on antioxidant capacity and proliferative potential of buffalo spermatogonial cells in vitro.
+  - animal study touching antioxidant endpoints (auto-tagged; verify before use).
+  - flags: disease_language, preclinical_only
+  - link: https://europepmc.org/article/MED/42822105
+
 - **2027** [animal/C_animal] Gut microbiome-targeted bile acid metabolomics integration reveals dietary cordycepin alleviates NAFLD in diabetic mice by enriching Clostridia and affecting the PXR/Sult2a1/CA7S.
   - animal study touching metabolic endpoints (auto-tagged; verify before use).
   - flags: disease_language, preclinical_only
@@ -103,11 +102,6 @@ _Generated: 2026-11-09_
   - rct study touching exercise_performance endpoints (auto-tagged; verify before use).
   - flags: none
   - link: https://europepmc.org/article/MED/42455764
-
-- **2026** [animal/C_animal] An Acetyl-CoA-Gated Metabolic Checkpoint Links Precursor Supply to Cordycepin Biosynthesis in &lt;i&gt;Cordyceps militaris&lt;/i&gt;.
-  - animal study touching metabolic endpoints (auto-tagged; verify before use).
-  - flags: preclinical_only
-  - link: https://europepmc.org/article/MED/42042030
 
 - **2026** [animal/C_animal] Antithrombotic Effects of Cordycepin-Enriched WIB-801CE via Inhibition of Thromboxane A&lt;sub&gt;2&lt;/sub&gt;-Induced αIIbβ&lt;sub&gt;3&lt;/sub&gt; Activation and Thrombin-Mediated Fibrin Clot Retraction.
   - animal study touching antioxidant endpoints (auto-tagged; verify before use).
@@ -159,17 +153,17 @@ _Generated: 2026-11-09_
   - flags: disease_language, preclinical_only
   - link: https://europepmc.org/article/MED/42184123
 
-- **2026** [animal/C_animal] Effects of cordycepin on antioxidant capacity and proliferative potential of buffalo spermatogonial cells in vitro.
-  - animal study touching antioxidant endpoints (auto-tagged; verify before use).
-  - flags: disease_language, preclinical_only
-  - link: https://europepmc.org/article/MED/42822105
+- **2026** [animal/C_animal] Exploration of the potential utilization value in &lt;i&gt;Cordyceps militaris&lt;/i&gt; substrate after industrial cultivation in terms of nutritional and pharmaceutical applications.
+  - animal study touching other endpoints (auto-tagged; verify before use).
+  - flags: preclinical_only
+  - link: https://europepmc.org/article/MED/42444510
 
 ## Stats snapshot
 
-- Total normalized records: **820**
-- research_only: **808**
-- needs_legal_review: **500**
-- approved liquor-context: **12**
+- Total normalized records: **821**
+- research_only: **810**
+- needs_legal_review: **506**
+- approved liquor-context: **11**
 
 ## See also
 

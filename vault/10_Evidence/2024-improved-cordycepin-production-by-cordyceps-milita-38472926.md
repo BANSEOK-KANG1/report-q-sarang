@@ -3,20 +3,10 @@ record_id: 6c33d778-ffc4-4a3b-82a6-c27934596940
 title: Improved Cordycepin Production by Cordyceps Militaris Using Corn Steep Liquor
   Hydrolysate as an Alternative Protein Nitrogen Source.
 authors:
-- Qing-Ying Luo
-- Hong-Fu Cao
-- Shu-Kun Liu
-- Min Wu
-- Shan-Shan Li
-- Zhi-Qing Zhang
-- An-Jun Chen
-- Guang-Hui Shen
-- He-Jun Wu
-- Mei-Liang Li
-- Xing-Yan Liu
-- Yong Jiang
-- Jun-Fei Bi
-- Zheng-You He
+- Ying Chang
+- Xiaolan Liu
+- Yan Jiao
+- Xiqun Zheng
 year: 2024
 journal: Foods (Basel, Switzerland)
 doi: 10.1080/10286020.2018.1539080
