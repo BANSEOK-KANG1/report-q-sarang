@@ -7,7 +7,7 @@ authors:
 - Y.M. Kim
 - Sang Woo Kim
 - Hye-Jin Hwang
-- Y.J. Cho
+- Youn Jeung Cho
 - Y.S. Lee
 - Chulho Song
 - Jong Won Yun

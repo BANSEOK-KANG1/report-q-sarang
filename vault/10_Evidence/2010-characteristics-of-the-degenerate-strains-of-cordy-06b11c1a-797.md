@@ -9,7 +9,7 @@ authors:
 - Zaifu Xu
 - Richou Han
 year: 2010
-journal: Mycosystema
+journal: 菌物学报
 doi: ''
 pmid: ''
 url: https://openalex.org/W2359716794

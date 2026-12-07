@@ -8,7 +8,7 @@ authors:
 - Yisang Yao
 - Xiuzhang Li
 - Zimei Wu
-- Ning-Zhi Tan
+- Ning zhi Tan
 - Zhouqing Luo
 - Weidong Xie
 - Jian‐Yong Wu

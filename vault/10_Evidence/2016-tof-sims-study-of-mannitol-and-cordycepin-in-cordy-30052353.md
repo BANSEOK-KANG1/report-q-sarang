@@ -1,6 +1,6 @@
 ---
 record_id: 722b79be-bf07-42a0-8b0a-801ae534512a
-title: '[TOF-SIMS Study of Mannitol and Cordycepin in Cordyceps Sinensis].'
+title: TOF-SIMS Study of Mannitol and Cordycepin in Cordyceps Sinensis
 authors:
 - Zhan-ping Li
 - Sanada Noriaki
@@ -35,7 +35,7 @@ tags:
 - market/research_only
 ---
 
-# [TOF-SIMS Study of Mannitol and Cordycepin in Cordyceps Sinensis].
+# TOF-SIMS Study of Mannitol and Cordycepin in Cordyceps Sinensis
 
 ## Summary fields
 - **Year:** 2016

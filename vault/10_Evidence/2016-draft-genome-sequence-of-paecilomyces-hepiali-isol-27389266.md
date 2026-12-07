@@ -1,6 +1,6 @@
 ---
 record_id: 7858181b-cf85-4619-a6b1-fd3968cb272c
-title: Draft Genome Sequence of Paecilomyces hepiali , Isolated from Cordyceps sinensis
+title: Draft Genome Sequence of Paecilomyces hepiali, Isolated from Cordyceps sinensis
 authors:
 - Yi Yu
 - Wenting Wang
@@ -40,7 +40,7 @@ tags:
 - market/research_only
 ---
 
-# Draft Genome Sequence of Paecilomyces hepiali , Isolated from Cordyceps sinensis
+# Draft Genome Sequence of Paecilomyces hepiali, Isolated from Cordyceps sinensis
 
 ## Summary fields
 - **Year:** 2016

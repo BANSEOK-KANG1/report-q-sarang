@@ -1,6 +1,6 @@
 # Marketing Evidence Brief — 제왕충초 × 코디세핀
 
-_Generated: 2026-11-23_
+_Generated: 2026-12-07_
 
 > 제왕충초 담금주는 **주류**입니다. 아래 내용은 효능 광고 승인이 아닙니다.
 > 소비자 카피는 법무 검토 후 `citation_status=approved` + `KR_liquor_context`만 사용하세요.
@@ -73,12 +73,6 @@ _Generated: 2026-11-23_
 - Allowed: Cordycepin is a compound studied in Cordyceps militaris / Cordyceps spp.; academic literature reports related research. (Not a disease-treatment claim; not for liquor efficacy advertising.)
 - Prohibited: Do not claim treatment/prevention/cure of disease; do not claim immune boost, fatigue recovery, anticancer effect, FDA/MFDS efficacy approval for liquor.
 
-### 2004 — Hyperproduction of Cordycepin by Two-Stage Dissolved Oxygen Control in Submerged Cultivation of Medicinal Mushroom Cordyceps militaris in Bioreactors
-- Strength: `C_animal` | Type: `animal`
-- DOI: 10.1021/bp049765r | PMID: 15458324
-- Allowed: Cordycepin is a compound studied in Cordyceps militaris / Cordyceps spp.; academic literature reports related research. (Not a disease-treatment claim; not for liquor efficacy advertising.)
-- Prohibited: Do not claim treatment/prevention/cure of disease; do not claim immune boost, fatigue recovery, anticancer effect, FDA/MFDS efficacy approval for liquor.
-
 ## Priority review queue (internal — not for ads)
 
 다음 항목은 자동 우선 검수 후보입니다. 광고에 바로 쓰지 마세요.
@@ -108,15 +102,20 @@ _Generated: 2026-11-23_
   - flags: disease_language, preclinical_only
   - link: https://europepmc.org/article/MED/41828477
 
-- **2026** [animal/C_animal] Cordycepin Alleviates Acute Lung Injury by Targeting TAK1 to Inhibit MAPK and NF-κB Signaling Pathways.
-  - animal study touching respiratory endpoints (auto-tagged; verify before use).
-  - flags: disease_language, preclinical_only
-  - link: https://europepmc.org/article/MED/42793111
+- **2026** [rct/A_human_RCT] Clinical efficacy of cordycepin in feline upper respiratory infection: A randomized trial.
+  - rct study touching respiratory endpoints (auto-tagged; verify before use).
+  - flags: disease_language
+  - link: https://europepmc.org/article/MED/43068792
 
 - **2026** [animal/C_animal] Cordycepin alleviates aluminium chloride-induced neurodevelopmental toxicity in zebrafish embryos by modulating inflammation and Wnt signaling.
   - animal study touching cognitive endpoints (auto-tagged; verify before use).
   - flags: disease_language, preclinical_only
   - link: https://pubmed.ncbi.nlm.nih.gov/42314834/
+
+- **2026** [animal/C_animal] Cordycepin ameliorates bone-fat imbalance in irradiation and microgravity-induced osteoporosis by activating A2BR/cAMP/PKA signaling.
+  - animal study touching antioxidant endpoints (auto-tagged; verify before use).
+  - flags: disease_language, preclinical_only
+  - link: https://europepmc.org/article/MED/43074550
 
 - **2026** [observational_human/B_limited_human] Cordycepin ameliorates lipopolysaccharide-challenged C2C12 myotube shrinkage by regulating sodium channel kinetics and inhibiting the protein degradation pathway.
   - observational_human study touching energy_fatigue endpoints (auto-tagged; verify before use).
@@ -153,17 +152,12 @@ _Generated: 2026-11-23_
   - flags: disease_language, preclinical_only
   - link: https://europepmc.org/article/MED/42184123
 
-- **2026** [animal/C_animal] Exploration of the potential utilization value in &lt;i&gt;Cordyceps militaris&lt;/i&gt; substrate after industrial cultivation in terms of nutritional and pharmaceutical applications.
-  - animal study touching other endpoints (auto-tagged; verify before use).
-  - flags: preclinical_only
-  - link: https://europepmc.org/article/MED/42444510
-
 ## Stats snapshot
 
-- Total normalized records: **821**
-- research_only: **810**
-- needs_legal_review: **506**
-- approved liquor-context: **11**
+- Total normalized records: **814**
+- research_only: **804**
+- needs_legal_review: **503**
+- approved liquor-context: **10**
 
 ## See also
 

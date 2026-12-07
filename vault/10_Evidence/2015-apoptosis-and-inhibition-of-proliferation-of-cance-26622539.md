@@ -15,10 +15,10 @@ pmid: '26622539'
 url: https://doi.org/10.3892/ol.2015.3273
 track: compound
 compound: cordycepin
-species: unclear
+species: Cordyceps_militaris
 study_type: animal
 evidence_strength: C_animal
-relevance_to_product: partial
+relevance_to_product: direct
 claim_category: other
 risk_flags:
 - disease_language
@@ -47,7 +47,7 @@ tags:
 - **Year:** 2015
 - **Study type:** animal
 - **Evidence strength:** C_animal
-- **Species:** unclear
+- **Species:** Cordyceps_militaris
 - **Compound:** cordycepin
 - **Claim category:** other
 - **Risk flags:** disease_language, preclinical_only
@@ -58,10 +58,10 @@ tags:
 - **URL:** https://doi.org/10.3892/ol.2015.3273
 
 ## Abstract
-, a traditional Chinese medicine. Previous studies investigating the inhibition of cancer cells by cordycepin identified that it not only promotes cell apoptosis, but also controls cell proliferation. Furthermore, studies have elucidated the molecular mechanisms of inhibiting cell proliferation by cordycepin binding the A3 adenosine receptor, activating G protein, inhibiting cAMP formation, decreasing glycogen synthase kinase-3β/β-catenin activation and suppressing cyclin D1 and c-myc expression. The most significant signaling pathway in which cell apoptosis is induced by cordycepin is the caspase pathway. Cordycepin induces cell apoptosis via binding the DR3 receptor and consequently activating caspase-8/-3. Taken together, these studies demonstrate that cordycepin may be used as a natural medicine, as it can not only control tumor cell proliferation, but also induce cancer cell apoptosis.
+Cordycepin, a 3-deoxyadenosine, is the predominant functional component of the fungus Cordyceps militaris, a traditional Chinese medicine. Previous studies investigating the inhibition of cancer cells by cordycepin identified that it not only promotes cell apoptosis, but also controls cell proliferation. Furthermore, studies have elucidated the molecular mechanisms of inhibiting cell proliferation by cordycepin binding the A3 adenosine receptor, activating G protein, inhibiting cAMP formation, decreasing glycogen synthase kinase-3β/β-catenin activation and suppressing cyclin D1 and c-myc expression. The most significant signaling pathway in which cell apoptosis is induced by cordycepin is the caspase pathway. Cordycepin induces cell apoptosis via binding the DR3 receptor and consequently activating caspase-8/-3. Taken together, these studies demonstrate that cordycepin may be used as a natural medicine, as it can not only control tumor cell proliferation, but also induce cancer cell apoptosis.
 
 ## Relevance notes
-Cordycepin-focused; verify species/form vs product
+_n/a_
 
 ## Compliance
 - Product context: Q-Sarang 제왕충초 **liquor** (not HFF).

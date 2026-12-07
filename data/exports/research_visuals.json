@@ -5,36 +5,7 @@
     "doi": "10.2174/2666082215666191018160333",
     "pmid": "38580687",
     "pmcid": "PMC10997757",
-    "figures": [
-      {
-        "type": "figure",
-        "src": "/research-figures/a-randomized-controlled-clinical-trial-examining-2024-38580687/41598_2024_58742_Fig1_HTML.gif",
-        "caption": "원문 Figure (41598_2024_58742_Fig1_HTML) — Europe PMC OA",
-        "source": "europepmc",
-        "filename": "41598_2024_58742_Fig1_HTML.gif"
-      },
-      {
-        "type": "figure",
-        "src": "/research-figures/a-randomized-controlled-clinical-trial-examining-2024-38580687/41598_2024_58742_Fig3_HTML.gif",
-        "caption": "원문 Figure (41598_2024_58742_Fig3_HTML) — Europe PMC OA",
-        "source": "europepmc",
-        "filename": "41598_2024_58742_Fig3_HTML.gif"
-      },
-      {
-        "type": "figure",
-        "src": "/research-figures/a-randomized-controlled-clinical-trial-examining-2024-38580687/41598_2024_58742_Fig4_HTML.gif",
-        "caption": "원문 Figure (41598_2024_58742_Fig4_HTML) — Europe PMC OA",
-        "source": "europepmc",
-        "filename": "41598_2024_58742_Fig4_HTML.gif"
-      },
-      {
-        "type": "figure",
-        "src": "/research-figures/a-randomized-controlled-clinical-trial-examining-2024-38580687/41598_2024_58742_Fig3_HTML.jpg",
-        "caption": "원문 Figure (41598_2024_58742_Fig3_HTML) — Europe PMC OA",
-        "source": "europepmc",
-        "filename": "41598_2024_58742_Fig3_HTML.jpg"
-      }
-    ],
+    "figures": [],
     "keywords": [
       "Immunomodulation",
       "Cordyceps militaris",
@@ -107,121 +78,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
-  },
-  "effect-of-cordyceps-militaris-extract-containing-2025-39572891": {
-    "slug": "effect-of-cordyceps-militaris-extract-containing-2025-39572891",
-    "record_id": "eeef8b19-3109-4d95-bb52-c60e5aa77287",
-    "doi": "10.1002/2211-5463.13930",
-    "pmid": "39572891",
-    "pmcid": "PMC11788751",
-    "figures": [
-      {
-        "type": "figure",
-        "src": "/research-figures/effect-of-cordyceps-militaris-extract-containing-2025-39572891/FEB4-15-335-g001.jpg",
-        "caption": "원문 Figure (FEB4-15-335-g001) — Europe PMC OA",
-        "source": "europepmc",
-        "filename": "FEB4-15-335-g001.jpg"
-      },
-      {
-        "type": "figure",
-        "src": "/research-figures/effect-of-cordyceps-militaris-extract-containing-2025-39572891/FEB4-15-335-g005.gif",
-        "caption": "원문 Figure (FEB4-15-335-g005) — Europe PMC OA",
-        "source": "europepmc",
-        "filename": "FEB4-15-335-g005.gif"
-      },
-      {
-        "type": "figure",
-        "src": "/research-figures/effect-of-cordyceps-militaris-extract-containing-2025-39572891/FEB4-15-335-g004.jpg",
-        "caption": "원문 Figure (FEB4-15-335-g004) — Europe PMC OA",
-        "source": "europepmc",
-        "filename": "FEB4-15-335-g004.jpg"
-      },
-      {
-        "type": "figure",
-        "src": "/research-figures/effect-of-cordyceps-militaris-extract-containing-2025-39572891/FEB4-15-335-g003.jpg",
-        "caption": "원문 Figure (FEB4-15-335-g003) — Europe PMC OA",
-        "source": "europepmc",
-        "filename": "FEB4-15-335-g003.jpg"
-      }
-    ],
-    "keywords": [
-      "Cell senescence",
-      "Oxidative stress",
-      "Cordyceps militaris",
-      "Adipocyte",
-      "cordycepin"
-    ],
-    "mesh_terms": [
-      "3T3-L1 Cells",
-      "Adipocytes",
-      "Animals",
-      "Mice, Inbred C57BL",
-      "Mice",
-      "Cordyceps",
-      "Obesity",
-      "Deoxyadenosines",
-      "Plant Extracts",
-      "Cell Differentiation",
-      "Lipolysis",
-      "Oxidative Stress",
-      "Male",
-      "Adipogenesis"
-    ],
-    "concepts": [
-      {
-        "name": "Cordycepin",
-        "score": 0.994,
-        "level": 2
-      },
-      {
-        "name": "Lipolysis",
-        "score": 0.852,
-        "level": 3
-      },
-      {
-        "name": "Adipogenesis",
-        "score": 0.794,
-        "level": 3
-      },
-      {
-        "name": "Cordyceps militaris",
-        "score": 0.792,
-        "level": 3
-      },
-      {
-        "name": "Adipocyte",
-        "score": 0.598,
-        "level": 3
-      },
-      {
-        "name": "Internal medicine",
-        "score": 0.475,
-        "level": 1
-      },
-      {
-        "name": "Cordyceps",
-        "score": 0.457,
-        "level": 2
-      },
-      {
-        "name": "Chemistry",
-        "score": 0.456,
-        "level": 0
-      }
-    ],
-    "cited_by_count": 8,
-    "reference_count": 37,
-    "publisher": "Wiley",
-    "journal": "FEBS open bio",
-    "oa_status": "gold",
-    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/2211-5463.13930",
-    "apis": {
-      "europepmc": true,
-      "openalex": true,
-      "crossref": true
-    },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "anti-inflammatory-effects-of-cordycepin-a-review-2020-33090621": {
     "slug": "anti-inflammatory-effects-of-cordycepin-a-review-2020-33090621",
@@ -276,7 +133,7 @@
         "level": 1
       }
     ],
-    "cited_by_count": 140,
+    "cited_by_count": 138,
     "reference_count": 114,
     "publisher": "Wiley",
     "journal": "Phytotherapy research : PTR",
@@ -287,7 +144,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "cordycepin-for-health-and-wellbeing-a-potent-bio-2020-32545666": {
     "slug": "cordycepin-for-health-and-wellbeing-a-potent-bio-2020-32545666",
@@ -381,7 +238,7 @@
         "level": 0
       }
     ],
-    "cited_by_count": 274,
+    "cited_by_count": 279,
     "reference_count": 146,
     "publisher": "MDPI AG",
     "journal": "Molecules",
@@ -392,7 +249,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "trends-in-the-immunomodulatory-effects-of-cordyc-2020-33328984": {
     "slug": "trends-in-the-immunomodulatory-effects-of-cordyc-2020-33328984",
@@ -481,7 +338,7 @@
         "level": 3
       }
     ],
-    "cited_by_count": 120,
+    "cited_by_count": 119,
     "reference_count": 100,
     "publisher": "Frontiers Media SA",
     "journal": "Frontiers in Pharmacology",
@@ -492,7 +349,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "cordyceps-polysaccharides-a-review-of-their-immu-2024-39519748": {
     "slug": "cordyceps-polysaccharides-a-review-of-their-immu-2024-39519748",
@@ -500,22 +357,7 @@
     "doi": "10.1089/jmf.2011.1575",
     "pmid": "39519748",
     "pmcid": "PMC11547421",
-    "figures": [
-      {
-        "type": "figure",
-        "src": "/research-figures/cordyceps-polysaccharides-a-review-of-their-immu-2024-39519748/molecules-29-05107-g001.gif",
-        "caption": "원문 Figure (molecules-29-05107-g001) — Europe PMC OA",
-        "source": "europepmc",
-        "filename": "molecules-29-05107-g001.gif"
-      },
-      {
-        "type": "figure",
-        "src": "/research-figures/cordyceps-polysaccharides-a-review-of-their-immu-2024-39519748/molecules-29-05107-g001.jpg",
-        "caption": "원문 Figure (molecules-29-05107-g001) — Europe PMC OA",
-        "source": "europepmc",
-        "filename": "molecules-29-05107-g001.jpg"
-      }
-    ],
+    "figures": [],
     "keywords": [
       "Cordyceps",
       "Polysaccharide",
@@ -575,7 +417,7 @@
         "level": 2
       }
     ],
-    "cited_by_count": 31,
+    "cited_by_count": 30,
     "reference_count": 45,
     "publisher": "SAGE Publications",
     "journal": "Molecules (Basel, Switzerland)",
@@ -586,7 +428,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "a-systematic-review-of-the-biological-effects-of-2021-34641429": {
     "slug": "a-systematic-review-of-the-biological-effects-of-2021-34641429",
@@ -689,7 +531,7 @@
         "level": 3
       }
     ],
-    "cited_by_count": 116,
+    "cited_by_count": 123,
     "reference_count": 355,
     "publisher": "MDPI AG",
     "journal": "Molecules",
@@ -700,7 +542,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "current-evidence-of-ergogenic-and-post-exercise--2026-41829950": {
     "slug": "current-evidence-of-ergogenic-and-post-exercise--2026-41829950",
@@ -804,7 +646,7 @@
         "level": 2
       }
     ],
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "reference_count": 143,
     "publisher": "MDPI AG",
     "journal": "",
@@ -815,7 +657,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "correction-cordyceps-spp-a-review-on-its-immune--2026-42699468": {
     "slug": "correction-cordyceps-spp-a-review-on-its-immune--2026-42699468",
@@ -824,16 +666,7 @@
     "pmid": "42699468",
     "pmcid": "PMC13544739",
     "figures": [],
-    "keywords": [
-      "Cordyceps",
-      "Immune system",
-      "Natural medicine",
-      "ethnopharmacology",
-      "cordycepin",
-      "Immunomodulatory",
-      "Clinical Studies",
-      "Immunostimulation"
-    ],
+    "keywords": [],
     "mesh_terms": [],
     "concepts": [
       {
@@ -877,7 +710,7 @@
         "level": 3
       }
     ],
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "reference_count": 0,
     "publisher": "Frontiers Media SA",
     "journal": "",
@@ -888,7 +721,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "an-immunomodulatory-mushroom-cordyceps-militaris-2026-41432716": {
     "slug": "an-immunomodulatory-mushroom-cordyceps-militaris-2026-41432716",
@@ -960,14 +793,14 @@
     "reference_count": 190,
     "publisher": "Wiley",
     "journal": "",
-    "oa_status": "bronze",
-    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ptr.70144",
+    "oa_status": "closed",
+    "oa_url": "https://europepmc.org/article/MED/41432716",
     "apis": {
       "europepmc": true,
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "medicinal-mushrooms-cordyceps-militaris-and-gano-2026-42868561": {
     "slug": "medicinal-mushrooms-cordyceps-militaris-and-gano-2026-42868561",
@@ -1045,7 +878,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "immunomodulation-and-protective-effects-of-cordy-2024-39590481": {
     "slug": "immunomodulation-and-protective-effects-of-cordy-2024-39590481",
@@ -1145,7 +978,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "effect-of-cordyceps-militaris-hot-water-extract--2019-32055207": {
     "slug": "effect-of-cordyceps-militaris-hot-water-extract--2019-32055207",
@@ -1232,7 +1065,7 @@
         "level": 1
       }
     ],
-    "cited_by_count": 17,
+    "cited_by_count": 18,
     "reference_count": 40,
     "publisher": "Japan Poultry Science Association",
     "journal": "The journal of poultry science",
@@ -1243,7 +1076,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "immunomodulatory-and-antioxidative-activity-of-c-2016-26853825": {
     "slug": "immunomodulatory-and-antioxidative-activity-of-c-2016-26853825",
@@ -1324,7 +1157,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "cordycepin-exhibits-anti-fatigue-effect-via-acti-2022-36399798": {
     "slug": "cordycepin-exhibits-anti-fatigue-effect-via-acti-2022-36399798",
@@ -1393,7 +1226,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "beneficial-effect-of-cordyceps-militaris-on-exer-2020-33312018": {
     "slug": "beneficial-effect-of-cordyceps-militaris-on-exer-2020-33312018",
@@ -1475,7 +1308,7 @@
         "level": 1
       }
     ],
-    "cited_by_count": 24,
+    "cited_by_count": 27,
     "reference_count": 24,
     "publisher": "Informa UK Limited",
     "journal": "Mycobiology",
@@ -1486,7 +1319,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "current-evidence-and-practical-considerations-fo-2026-42588175": {
     "slug": "current-evidence-and-practical-considerations-fo-2026-42588175",
@@ -1494,22 +1327,7 @@
     "doi": "10.3390/nu18152552",
     "pmid": "42588175",
     "pmcid": "PMC13468014",
-    "figures": [
-      {
-        "type": "figure",
-        "src": "/research-figures/current-evidence-and-practical-considerations-fo-2026-42588175/nutrients-18-02552-g001.jpg",
-        "caption": "원문 Figure (nutrients-18-02552-g001) — Europe PMC OA",
-        "source": "europepmc",
-        "filename": "nutrients-18-02552-g001.jpg"
-      },
-      {
-        "type": "figure",
-        "src": "/research-figures/current-evidence-and-practical-considerations-fo-2026-42588175/nutrients-18-02552-g001.gif",
-        "caption": "원문 Figure (nutrients-18-02552-g001) — Europe PMC OA",
-        "source": "europepmc",
-        "filename": "nutrients-18-02552-g001.gif"
-      }
-    ],
+    "figures": [],
     "keywords": [
       "Cordyceps",
       "Fatigue",
@@ -1587,7 +1405,7 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
   },
   "skeletal-muscle-mitochondrial-methylation-neurot-2026-42682565": {
     "slug": "skeletal-muscle-mitochondrial-methylation-neurot-2026-42682565",
@@ -1688,6 +1506,90 @@
       "openalex": true,
       "crossref": true
     },
-    "fetched_at": "2026-11-23"
+    "fetched_at": "2026-12-07"
+  },
+  "effects-of-cordycepin-on-antioxidant-capacity-an-2027-42822105": {
+    "slug": "effects-of-cordycepin-on-antioxidant-capacity-an-2027-42822105",
+    "record_id": "90ae4d15-6cd0-4730-9c18-a913edbbeabe",
+    "doi": "10.1016/j.theriogenology.2026.118228",
+    "pmid": "42822105",
+    "pmcid": "",
+    "figures": [],
+    "keywords": [
+      "Cell proliferation",
+      "Oxidative stress",
+      "Antioxidant capacity",
+      "cordycepin",
+      "Mitochondrial Dynamics",
+      "Buffalo Spermatogonial Cells"
+    ],
+    "mesh_terms": [
+      "Spermatogonia",
+      "Cells, Cultured",
+      "Animals",
+      "Buffaloes",
+      "Reactive Oxygen Species",
+      "Deoxyadenosines",
+      "Antioxidants",
+      "Apoptosis",
+      "Cell Proliferation",
+      "Oxidative Stress",
+      "Male",
+      "Membrane Potential, Mitochondrial"
+    ],
+    "concepts": [
+      {
+        "name": "Cordycepin",
+        "score": 0.948,
+        "level": 2
+      },
+      {
+        "name": "Oxidative stress",
+        "score": 0.704,
+        "level": 2
+      },
+      {
+        "name": "Intracellular",
+        "score": 0.653,
+        "level": 2
+      },
+      {
+        "name": "Mitochondrion",
+        "score": 0.583,
+        "level": 2
+      },
+      {
+        "name": "Biology",
+        "score": 0.561,
+        "level": 0
+      },
+      {
+        "name": "Reactive oxygen species",
+        "score": 0.547,
+        "level": 2
+      },
+      {
+        "name": "Antioxidant",
+        "score": 0.541,
+        "level": 2
+      },
+      {
+        "name": "Apoptosis",
+        "score": 0.529,
+        "level": 2
+      }
+    ],
+    "cited_by_count": 0,
+    "reference_count": 37,
+    "publisher": "Elsevier BV",
+    "journal": "",
+    "oa_status": "closed",
+    "oa_url": "https://europepmc.org/article/MED/42822105",
+    "apis": {
+      "europepmc": true,
+      "openalex": true,
+      "crossref": true
+    },
+    "fetched_at": "2026-12-07"
   }
 }

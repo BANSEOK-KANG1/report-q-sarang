@@ -3,14 +3,14 @@ record_id: 6bf0db81-2425-4b9a-8d57-9c0ea6293096
 title: Predictive Modeling of Cordycepin Content in Cordyceps militaris Using Machine
   Learning Based on Cultivation Conditions.
 authors:
-- Ha SY
-- Kim HC
-- Yang JK.
+- Si Young Ha
+- Hyeon Cheol Kim
+- Jae-Kyung Yang
 year: 2026
-journal: ''
+journal: Journal of basic microbiology
 doi: 10.1002/jobm.70148
 pmid: '41636097'
-url: https://europepmc.org/article/MED/41636097
+url: https://pubmed.ncbi.nlm.nih.gov/41636097/
 track: militaris
 compound: cordycepin
 species: Cordyceps_militaris
@@ -28,6 +28,7 @@ jurisdiction_caveats:
 - not_HFF_product
 source_apis:
 - europepmc
+- pubmed
 full_text_available: false
 tags:
 - evidence

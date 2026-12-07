@@ -1,6 +1,6 @@
 ---
 record_id: 87c1cf27-e93f-4f65-807b-80b41d0e2530
-title: 'Use of Ophiocordyceps sinensis (syn. Cordyceps sinensis ) combined with angiotensin-converting
+title: 'Use of Ophiocordyceps sinensis (syn. Cordyceps sinensis) combined with angiotensin-converting
   enzyme inhibitors (ACEI)/angiotensin receptor blockers (ARB) versus ACEI/ARB alone
   in the treatment of diabetic kidney disease: a meta-analysis'
 authors:
@@ -44,7 +44,7 @@ tags:
 - market/research_only
 ---
 
-# Use of Ophiocordyceps sinensis (syn. Cordyceps sinensis ) combined with angiotensin-converting enzyme inhibitors (ACEI)/angiotensin receptor blockers (ARB) versus ACEI/ARB alone in the treatment of diabetic kidney disease: a meta-analysis
+# Use of Ophiocordyceps sinensis (syn. Cordyceps sinensis) combined with angiotensin-converting enzyme inhibitors (ACEI)/angiotensin receptor blockers (ARB) versus ACEI/ARB alone in the treatment of diabetic kidney disease: a meta-analysis
 
 ## Summary fields
 - **Year:** 2015

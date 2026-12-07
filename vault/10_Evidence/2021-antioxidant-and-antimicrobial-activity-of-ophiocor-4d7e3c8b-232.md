@@ -5,7 +5,7 @@ title: Antioxidant and Antimicrobial Activity of Ophiocordyceps sinensis and Pae
 authors:
 - Lucia Ungvarská Maľučká
 - Anna Uhrinová
-- J. Harvanová
+- Jarmila Harvanová
 - Ľudmila Tkáčiková
 - Martin Pavlík
 year: 2021

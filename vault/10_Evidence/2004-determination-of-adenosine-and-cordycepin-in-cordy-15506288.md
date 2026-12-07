@@ -1,7 +1,7 @@
 ---
 record_id: b0c77cbe-23e4-4823-9b64-0e7d5946134e
-title: '[Determination of adenosine and cordycepin in Cordyceps sinensis and C. militarris
-  with HPLC-ESI-MS].'
+title: Determination of adenosine and cordycepin in Cordyceps sinensis and C. militarris
+  with HPLC-ESI-MS
 authors:
 - 黄兰芳
 - 郭方遒
@@ -37,7 +37,7 @@ tags:
 - market/research_only
 ---
 
-# [Determination of adenosine and cordycepin in Cordyceps sinensis and C. militarris with HPLC-ESI-MS].
+# Determination of adenosine and cordycepin in Cordyceps sinensis and C. militarris with HPLC-ESI-MS
 
 ## Summary fields
 - **Year:** 2004

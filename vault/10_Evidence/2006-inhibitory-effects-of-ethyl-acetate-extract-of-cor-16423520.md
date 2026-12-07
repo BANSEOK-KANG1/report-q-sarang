@@ -5,7 +5,7 @@ title: Inhibitory effects of ethyl acetate extract of Cordyceps sinensis myceliu
 authors:
 - Jian‐Yong Wu
 - Qiao Xia Zhang
-- Po Hong Leung
+- Po-Hong Leung
 year: 2006
 journal: Phytomedicine
 doi: 10.1016/j.phymed.2005.11.005

@@ -6,7 +6,7 @@ title_ko: 'An Immunomodulatory Mushroom, Cordyceps(cordyceps) militaris(cordycep
   vivo)(in vivo)) Studies and Clinical Trials.'
 slug: an-immunomodulatory-mushroom-cordyceps-militaris-2026-41432716
 record_id: 7abff759-52d0-4b88-930c-e1e1c41bd557
-date: '2026-11-23'
+date: '2026-12-07'
 year: 2026
 authors:
 - Yang EJ
@@ -43,7 +43,7 @@ tags:
 - cordycepin
 - evidence
 - 제왕충초
-generated: '2026-11-23'
+generated: '2026-12-07'
 visuals: []
 api_meta:
   keywords:
@@ -90,13 +90,13 @@ api_meta:
   reference_count: 190
   publisher: Wiley
   journal: ''
-  oa_status: bronze
-  oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ptr.70144
+  oa_status: closed
+  oa_url: https://europepmc.org/article/MED/41432716
   apis:
     europepmc: true
     openalex: true
     crossref: true
-  fetched_at: '2026-11-23'
+  fetched_at: '2026-12-07'
 translations:
   title_ko: 'An Immunomodulatory Mushroom, Cordyceps(cordyceps) militaris(cordyceps
     militaris), and Its Constituents: A Review of 시험관(시험관(in vitro)(in vitro))/생체(생체(in

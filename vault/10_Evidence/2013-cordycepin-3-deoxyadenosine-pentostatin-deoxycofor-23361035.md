@@ -1,7 +1,7 @@
 ---
 record_id: adeeb45d-cebc-4bf0-a121-2a53a690f5ce
 title: Cordycepin (3′-deoxyadenosine) pentostatin (deoxycoformycin) combination treatment
-  of mice experimentally infected withTrypanosoma evansi
+  of mice experimentally infected with Trypanosoma evansi
 authors:
 - Luciana Dalla Rosa
 - Aleksandro Schafer Da Silva
@@ -47,7 +47,7 @@ tags:
 - market/research_only
 ---
 
-# Cordycepin (3′-deoxyadenosine) pentostatin (deoxycoformycin) combination treatment of mice experimentally infected withTrypanosoma evansi
+# Cordycepin (3′-deoxyadenosine) pentostatin (deoxycoformycin) combination treatment of mice experimentally infected with Trypanosoma evansi
 
 ## Summary fields
 - **Year:** 2013

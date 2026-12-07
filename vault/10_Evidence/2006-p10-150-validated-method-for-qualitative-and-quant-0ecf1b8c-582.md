@@ -4,7 +4,7 @@ title: '[P10-150] Validated method for qualitative and quantitive analytical met
   for 3''-deoxyadenosine (cordycepin)'
 authors:
 - Su-Chan Lee
-- Il Woong Kim
+- Il‐Woong Kim
 - Sung‐Won Kim
 - Sung‐Min Kim
 - Nam‐Ho Kim

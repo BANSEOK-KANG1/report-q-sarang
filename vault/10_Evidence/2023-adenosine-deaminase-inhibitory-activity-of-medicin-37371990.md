@@ -19,7 +19,7 @@ journal: Antioxidants (Basel, Switzerland)
 doi: 10.1007/s11101-021-09745-5
 pmid: '37371990'
 url: https://pubmed.ncbi.nlm.nih.gov/37371990/
-track: militaris
+track: compound
 compound: cordycepin
 species: Cordyceps_militaris
 study_type: animal

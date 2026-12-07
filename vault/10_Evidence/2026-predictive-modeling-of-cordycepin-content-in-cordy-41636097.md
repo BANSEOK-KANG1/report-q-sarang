@@ -3,14 +3,14 @@ record_id: 6bf0db81-2425-4b9a-8d57-9c0ea6293096
 title: Predictive Modeling of Cordycepin Content in Cordyceps militaris Using Machine
   Learning Based on Cultivation Conditions.
 authors:
-- Ha SY
-- Kim HC
-- Yang JK.
+- Si Young Ha
+- Hyeon Cheol Kim
+- Jae-Kyung Yang
 year: 2026
-journal: ''
+journal: Journal of basic microbiology
 doi: 10.1002/jobm.70148
 pmid: '41636097'
-url: https://europepmc.org/article/MED/41636097
+url: https://pubmed.ncbi.nlm.nih.gov/41636097/
 track: militaris
 compound: cordycepin
 species: Cordyceps_militaris
@@ -28,6 +28,7 @@ jurisdiction_caveats:
 - not_HFF_product
 source_apis:
 - europepmc
+- pubmed
 full_text_available: false
 tags:
 - evidence
@@ -50,7 +51,7 @@ tags:
 - **Citation status:** approved
 - **DOI:** 10.1002/jobm.70148
 - **PMID:** 41636097
-- **URL:** https://europepmc.org/article/MED/41636097
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/41636097/
 
 ## Abstract
 Cordycepin, a nucleoside analog derived from Cordyceps militaris, is a bioactive compound with potent pharmacological properties and growing relevance in functional food and pharmaceutical industries. However, its production is highly variable depending on cultivation conditions, making real-time and scalable prediction essential for efficient process control. This study aimed to develop a machine learning-based predictive model to estimate cordycepin content based on measurable cultivation parameters. Three machine learning algorithms-XGBoost, Random Forest, and Support Vector Machine-were trained using experimental data encompassing environmental and nutritional factors. Model validation was conducted using Tropsha's statistical criteria, and model explainability was achieved through SHAP analysis. A user-friendly GUI was also developed for real-time prediction and application. Among the models, XGBoost demonstrated the highest performance with a cross-validated Q² of 0.9087 and an R² of 0.9544, satisfying all statistical requirements for reliability. SHAP analysis identified light wavelength and carbon/nitrogen ratio as the most influential factors in cordycepin biosynthesis. The developed GUI enables end-users to input cultivation conditions and receive immediate predictions, facilitating data-driven decision-making. This approach offers a scalable and interpretable framework for optimizing bioactive compound production in edible fungi, with potential application in smart bioprocessing and precision fermentation.

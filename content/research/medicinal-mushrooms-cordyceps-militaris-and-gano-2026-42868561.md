@@ -7,7 +7,7 @@ title_ko: Medicinal Mushrooms Cordyceps(cordyceps) militaris(cordyceps militaris
   and Hepatoprotective Effects in Cyclophosphamide-Induced Immunosuppressed Mice.
 slug: medicinal-mushrooms-cordyceps-militaris-and-gano-2026-42868561
 record_id: e368d757-cc73-4ccc-bbfe-6f08ae931e7e
-date: '2026-11-23'
+date: '2026-12-07'
 year: 2026
 authors:
 - Ren C
@@ -46,7 +46,7 @@ tags:
 - cordycepin
 - evidence
 - 제왕충초
-generated: '2026-11-23'
+generated: '2026-12-07'
 visuals: []
 api_meta:
   keywords: []
@@ -99,7 +99,7 @@ api_meta:
     europepmc: true
     openalex: true
     crossref: true
-  fetched_at: '2026-11-23'
+  fetched_at: '2026-12-07'
 translations:
   title_ko: Medicinal Mushrooms Cordyceps(cordyceps) militaris(cordyceps militaris)
     and Ganoderma lucidum-Based Beverage with Adjunctive Herbs Exerts Immunomodulatory

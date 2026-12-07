@@ -7,7 +7,7 @@ authors:
 - Ming Sheng Dong
 - Xiao Hong Chen
 - Mei Jiang
-- Xin Lv
+- Xin Jun Lv
 - Guijun Yan
 year: 2007
 journal: World Journal of Microbiology and Biotechnology

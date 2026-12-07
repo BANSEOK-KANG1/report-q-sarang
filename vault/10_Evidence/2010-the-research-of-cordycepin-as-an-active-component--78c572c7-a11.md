@@ -52,7 +52,7 @@ tags:
 - **URL:** https://openalex.org/W2364823656
 
 ## Abstract
-Cordycepin(3,-deoxyadenosine) is a kind of nucleoside analogue,has multiple pharmacologic actions,such as anti-tumor,anti-microbial,anti-inflammatory and immunomodulatory effect.This paper discussed the possible mechanism of its pharmacologic effect.
+Cordycepin(3,-deoxyadenosine) is a kind of nucleoside analogue,has multiple pharmacologic actions,such as anti-tumor,anti-microbial,anti-inflammatory and immunomodulatory effect. This paper discussed the possible mechanism of its pharmacologic effect.
 
 ## Relevance notes
 Cordycepin-focused; verify species/form vs product

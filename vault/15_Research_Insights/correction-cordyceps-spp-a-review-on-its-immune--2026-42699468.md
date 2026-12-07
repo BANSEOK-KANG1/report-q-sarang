@@ -5,7 +5,7 @@ title_ko: 'Correction: Cordyceps(cordyceps) spp.: a review on its immune-stimula
   and other biological potentials.'
 slug: correction-cordyceps-spp-a-review-on-its-immune--2026-42699468
 record_id: 20b4472b-24aa-459a-a24c-c72bd212bf96
-date: '2026-11-23'
+date: '2026-12-07'
 year: 2026
 authors:
 - Das G
@@ -48,18 +48,10 @@ tags:
 - cordycepin
 - evidence
 - 제왕충초
-generated: '2026-11-23'
+generated: '2026-12-07'
 visuals: []
 api_meta:
-  keywords:
-  - Cordyceps
-  - Immune system
-  - Natural medicine
-  - ethnopharmacology
-  - cordycepin
-  - Immunomodulatory
-  - Clinical Studies
-  - Immunostimulation
+  keywords: []
   mesh_terms: []
   concepts:
   - name: Cordyceps
@@ -86,7 +78,7 @@ api_meta:
   - name: Biological activity
     score: 0.312
     level: 3
-  cited_by_count: 0
+  cited_by_count: 1
   reference_count: 0
   publisher: Frontiers Media SA
   journal: ''
@@ -96,7 +88,7 @@ api_meta:
     europepmc: true
     openalex: true
     crossref: true
-  fetched_at: '2026-11-23'
+  fetched_at: '2026-12-07'
 translations:
   title_ko: 'Correction: Cordyceps(cordyceps) spp.: a review on its immune-stimulatory
     and other biological potentials.'

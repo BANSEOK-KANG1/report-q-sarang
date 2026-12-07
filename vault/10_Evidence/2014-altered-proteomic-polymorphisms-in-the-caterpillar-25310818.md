@@ -11,7 +11,7 @@ authors:
 - Ning zhi Tan
 - Jian‐Yong Wu
 - Luqun Ni
-- Jia-Shi Zhu
+- Jia‐Shi Zhu
 year: 2014
 journal: PLoS ONE
 doi: 10.1371/journal.pone.0109083

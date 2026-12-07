@@ -4,7 +4,7 @@ title: Pharmacological research progress of cordycepin
 authors:
 - Kang Ji
 year: 2011
-journal: Mycosystema
+journal: 菌物学报
 doi: ''
 pmid: ''
 url: https://openalex.org/W2355817458
@@ -52,7 +52,7 @@ tags:
 - **URL:** https://openalex.org/W2355817458
 
 ## Abstract
-Cordycepin(3'-deoxyadenosine),a nucleoside analog,is reported to possess many pharmacological activities.It was regarded as the agent responsible for immunological regulation,anti-tumor,antifungal action,anti-virus,anti-leukemia,antidiabetics and hypolipidaemic activities.This is a review dealing with the problems in the clinical application,the prospects of future development and the pharmacological activities of cordycepin.
+Cordycepin(3'-deoxyadenosine),a nucleoside analog,is reported to possess many pharmacological activities. It was regarded as the agent responsible for immunological regulation,anti-tumor,antifungal action,anti-virus,anti-leukemia,antidiabetics and hypolipidaemic activities. This is a review dealing with the problems in the clinical application,the prospects of future development and the pharmacological activities of cordycepin.
 
 ## Relevance notes
 Cordycepin-focused; verify species/form vs product

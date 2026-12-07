@@ -17,9 +17,9 @@ species: unclear
 study_type: animal
 evidence_strength: C_animal
 relevance_to_product: partial
-claim_category: other
+claim_category: exercise_performance
 risk_flags:
-- missing_abstract
+- disease_language
 - preclinical_only
 maps_to_market: research_only
 citation_status: needs_legal_review
@@ -27,6 +27,7 @@ priority_review: false
 jurisdiction_caveats:
 - KR_liquor_no_disease_claims
 - not_HFF_product
+- disease_language_in_source
 - research_only
 source_apis:
 - openalex
@@ -46,8 +47,8 @@ tags:
 - **Evidence strength:** C_animal
 - **Species:** unclear
 - **Compound:** cordycepin
-- **Claim category:** other
-- **Risk flags:** missing_abstract, preclinical_only
+- **Claim category:** exercise_performance
+- **Risk flags:** disease_language, preclinical_only
 - **Maps to market:** research_only
 - **Citation status:** needs_legal_review
 - **DOI:** 10.38212/2224-6614.2569
@@ -55,7 +56,7 @@ tags:
 - **URL:** https://doi.org/10.38212/2224-6614.2569
 
 ## Abstract
-_No abstract_
+The concentrations of adenosine and cordycepin, 3'-deoxyadenosine in the hot water extract and ergosterol in the ethanol extract of a cultivated Antrodia camphorata were measured by high performance liquid chromatography (HPLC) method. The procedure were carried out on a reversed-phase C18 column by linear gradient elution, using four eluents as mobile phase and by isocratic elution, using 100% methanol as mobile phase, respectively. The analysis was completed within 20 min. The application of this method for quantitation of adenosine and cordycepin in 5-L and 100-L fermentation from two A.camphorata strains BCRC 35396 and BCRC 35398 were described. Comparison of adenosine, cordycepin and ergosterol contents were made with different treatment of 700-L fermentation broth.
 
 ## Relevance notes
 Cordycepin-focused; verify species/form vs product

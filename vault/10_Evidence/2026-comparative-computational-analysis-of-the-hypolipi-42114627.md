@@ -11,12 +11,12 @@ journal: ''
 doi: 10.1016/j.fitote.2026.107272
 pmid: '42114627'
 url: https://europepmc.org/article/MED/42114627
-track: compound
+track: militaris
 compound: cordycepin
 species: mixed
 study_type: animal
 evidence_strength: C_animal
-relevance_to_product: partial
+relevance_to_product: direct
 claim_category: metabolic
 risk_flags:
 - preclinical_only
@@ -58,7 +58,7 @@ tags:
 Hyperlipidaemia (HLP) arises from impaired lipid homeostasis in the setting of chronic low-grade inflammation, yet mechanistic comparisons between the edible medicinal fungi Cordyceps militaris and Ophiocordyceps sinensis remain scarce. Here, we combined chemical profiling with target/pathway prioritisation and structure-based modelling to define shared and species-specific lipid-regulatory features of these two fungi, followed by in vivo validation of cordycepin, a representative component of C. militaris, in high-fat diet (HFD)-fed mice. Integrated network analysis identified 72 common HLP-related targets, supporting convergence on inflammation-metabolism crosstalk. C. militaris displayed a more concentrated signature, characterised by GRIK family and proteasome-associated hubs and prominent enrichment of AMPK-related signalling. In contrast, O. sinensis was preferentially associated with upstream regulatory networks including insulin signalling, PI3K-Akt, MAPK and HIF-1. Molecular dynamics simulations showed relatively stable behaviour for the GRIK5-cordycepin and HCAR2-nicotinic acid complexes, whereas ERBB2-cerevisterol exhibited larger conformational fluctuation. MM-PBSA calculations further provided quantitative support for ligand-target association in the selected representative complexes. HPLC confirmed cordycepin as a characteristic component of C. militaris. In vivo, cordycepin improved fasting glucose and circulating lipid profiles, alleviated hepatic steatosis-like changes, and was accompanied by increased hepatic Prkaa1 and decreased Srebf1 expression. Collectively, these findings provide comparative computational insights into the hypolipidaemic potential of C. militaris and O. sinensis, while supporting cordycepin as a bioactive constituent of C. militaris associated with transcriptional changes related to AMPK/SREBP-1c signalling. The predicted regulatory features of O. sinensis still require direct experimental validation.
 
 ## Relevance notes
-Cordycepin-focused; verify species/form vs product
+_n/a_
 
 ## Compliance
 - Product context: Q-Sarang 제왕충초 **liquor** (not HFF).

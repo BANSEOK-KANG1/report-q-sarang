@@ -5,7 +5,7 @@ title_ko: A 무작위 배정 controlled clinical trial examining the effects of 
   militaris(cordyceps militaris) beverage on the immune response in healthy adults.
 slug: a-randomized-controlled-clinical-trial-examining-2024-38580687
 record_id: 0a0492f5-f2ee-4785-84fe-aaa8a50450e4
-date: '2026-11-23'
+date: '2026-12-07'
 year: 2024
 authors:
 - Atcharaporn Ontawong
@@ -41,28 +41,8 @@ tags:
 - cordycepin
 - evidence
 - 제왕충초
-generated: '2026-11-23'
-visuals:
-- type: figure
-  src: /research-figures/a-randomized-controlled-clinical-trial-examining-2024-38580687/41598_2024_58742_Fig1_HTML.gif
-  caption: 원문 Figure (41598_2024_58742_Fig1_HTML) — Europe PMC OA
-  source: europepmc
-  filename: 41598_2024_58742_Fig1_HTML.gif
-- type: figure
-  src: /research-figures/a-randomized-controlled-clinical-trial-examining-2024-38580687/41598_2024_58742_Fig3_HTML.gif
-  caption: 원문 Figure (41598_2024_58742_Fig3_HTML) — Europe PMC OA
-  source: europepmc
-  filename: 41598_2024_58742_Fig3_HTML.gif
-- type: figure
-  src: /research-figures/a-randomized-controlled-clinical-trial-examining-2024-38580687/41598_2024_58742_Fig4_HTML.gif
-  caption: 원문 Figure (41598_2024_58742_Fig4_HTML) — Europe PMC OA
-  source: europepmc
-  filename: 41598_2024_58742_Fig4_HTML.gif
-- type: figure
-  src: /research-figures/a-randomized-controlled-clinical-trial-examining-2024-38580687/41598_2024_58742_Fig3_HTML.jpg
-  caption: 원문 Figure (41598_2024_58742_Fig3_HTML) — Europe PMC OA
-  source: europepmc
-  filename: 41598_2024_58742_Fig3_HTML.jpg
+generated: '2026-12-07'
+visuals: []
 api_meta:
   keywords:
   - Immunomodulation
@@ -116,7 +96,7 @@ api_meta:
     europepmc: true
     openalex: true
     crossref: true
-  fetched_at: '2026-11-23'
+  fetched_at: '2026-12-07'
 translations:
   title_ko: A 무작위 배정 controlled clinical trial examining the effects of Cordyceps(cordyceps)
     militaris(cordyceps militaris) beverage on the immune response in healthy adults.

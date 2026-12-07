@@ -5,7 +5,7 @@ title_ko: 'Trends in the Immunomodulatory Effects of Cordyceps(cordyceps) milita
   militaris): Total 추출물s, 다당류s and 코디세핀'
 slug: trends-in-the-immunomodulatory-effects-of-cordyc-2020-33328984
 record_id: f6247e36-9e13-4308-8859-bc440e0c1d75
-date: '2026-11-23'
+date: '2026-12-07'
 year: 2020
 authors:
 - Chun‐Ting Lee
@@ -46,7 +46,7 @@ tags:
 - cordycepin
 - evidence
 - 제왕충초
-generated: '2026-11-23'
+generated: '2026-12-07'
 visuals:
 - type: figure
   src: /research-figures/trends-in-the-immunomodulatory-effects-of-cordyc-2020-33328984/fphar-11-575704-g001.jpg
@@ -102,7 +102,7 @@ api_meta:
   - name: Medicinal fungi
     score: 0.426
     level: 3
-  cited_by_count: 120
+  cited_by_count: 119
   reference_count: 100
   publisher: Frontiers Media SA
   journal: Frontiers in Pharmacology
@@ -112,7 +112,7 @@ api_meta:
     europepmc: true
     openalex: true
     crossref: true
-  fetched_at: '2026-11-23'
+  fetched_at: '2026-12-07'
 translations:
   title_ko: 'Trends in the Immunomodulatory Effects of Cordyceps(cordyceps) militaris(cordyceps
     militaris): Total 추출물s, 다당류s and 코디세핀'
@@ -142,7 +142,7 @@ translations:
       militaris, namely total extracts, polysaccharides and cordycepin. Total extracts
       obtained using water or 50% ethyl alcohol and polysaccharides from C. militaris
       were discovered to tend to promote type 1 immunity, whereas total extracts obtained
-      using 70–80% ethyl alcohol and cordycepin from C. militaris were more likely
+      using 70-80% ethyl alcohol and cordycepin from C. militaris were more likely
       to promote type 2 immunity. This article is the first to classify the immunomodulatory
       effects of different extracts of C. militaris. In addition, we discovered a
       relationship between different segments or extracts and differing types of immunity.
@@ -156,7 +156,7 @@ translations:
       effects of different 추출물s of C. militaris, namely total 추출물s, 다당류s and 코디세핀.
       Total 추출물s obtained using water or 50% ethyl alcohol and 다당류s from C. militaris
       were discovered to tend to promote type 1 immunity, whereas total 추출물s obtained
-      using 70–80% ethyl alcohol and 코디세핀 from C. militaris were more likely to promote
+      using 70-80% ethyl alcohol and 코디세핀 from C. militaris were more likely to promote
       type 2 immunity. This article is the first to classify the immunomodulatory
       effects of different 추출물s of C. militaris. In addition, we discovered a relationship
       between different segments or 추출물s and differing types of immunity. This review
@@ -171,7 +171,7 @@ translations:
       In this review, we catalog the immunomodulatory effects of different 추출물s of
       C. militaris, namely total 추출물s, 다당류s and 코디세핀. Total 추출물s obtained using water
       or 50% ethyl alcohol and 다당류s from C. militaris were discovered to tend to promote
-      type 1 immunity, whereas total 추출물s obtained using 70–80% ethyl alcohol and
+      type 1 immunity, whereas total 추출물s obtained using 70-80% ethyl alcohol and
       코디세핀 from C. militaris were more likely to promote type 2 immunity. This article
       is the first to classify the immunomodulatory effects of different 추출물s of C.
       militaris. In addition, we discovered a relationship between different segments
@@ -214,7 +214,7 @@ translations:
       militaris, namely total extracts, polysaccharides and cordycepin. Total extracts
       obtained using water or 50% ethyl alcohol and polysaccharides from C. militaris
       were discovered to tend to promote type 1 immunity, whereas total extracts obtained
-      using 70–80% ethyl alcohol and cordycepin from C. militaris were more likely
+      using 70-80% ethyl alcohol and cordycepin from C. militaris were more likely
       to promote type 2 immunity. This article is the first to classify the immunomodulatory
       effects of different extracts of C. militaris. In addition, we discovered a
       relationship between different segments or extracts and differing types of immunity.
@@ -228,7 +228,7 @@ translations:
       effects of different 추출물s of C. militaris, namely total 추출물s, 다당류s and 코디세핀.
       Total 추출물s obtained using water or 50% ethyl alcohol and 다당류s from C. militaris
       were discovered to tend to promote type 1 immunity, whereas total 추출물s obtained
-      using 70–80% ethyl alcohol and 코디세핀 from C. militaris were more likely to promote
+      using 70-80% ethyl alcohol and 코디세핀 from C. militaris were more likely to promote
       type 2 immunity. This article is the first to classify the immunomodulatory
       effects of different 추출물s of C. militaris. In addition, we discovered a relationship
       between different segments or 추출물s and differing types of immunity. This review
@@ -243,7 +243,7 @@ translations:
       In this review, we catalog the immunomodulatory effects of different 추출물s of
       C. militaris, namely total 추출물s, 다당류s and 코디세핀. Total 추출물s obtained using water
       or 50% ethyl alcohol and 다당류s from C. militaris were discovered to tend to promote
-      type 1 immunity, whereas total 추출물s obtained using 70–80% ethyl alcohol and
+      type 1 immunity, whereas total 추출물s obtained using 70-80% ethyl alcohol and
       코디세핀 from C. militaris were more likely to promote type 2 immunity. This article
       is the first to classify the immunomodulatory effects of different 추출물s of C.
       militaris. In addition, we discovered a relationship between different segments
@@ -263,7 +263,7 @@ translations:
 
 ### 초록 요지
 
-Cordyceps militaris (C. militaris) is a fungus with a long history of widespread use in folk medicine, and its biological and medicinal functions are well studied. A crucial pharmacological effect of C. militaris is immunomodulation. In this review, we catalog the immunomodulatory effects of different extracts of C. militaris, namely total extracts, polysaccharides and cordycepin. Total extracts obtained using water or 50% ethyl alcohol and polysaccharides from C. militaris were discovered to tend to promote type 1 immunity, whereas total extracts obtained using 70–80% ethyl alcohol and cordycepin from C. militaris were more likely to promote type 2 immunity. This article is the first to classify the immunomodulatory effects of different extracts of C. militaris. In addition, we discovered a relationship between different segments or extracts and differing types of immunity. This review can provide the readers a comprehensive understanding on the immunomodulatory effects of the precious folk medicine and guidance on its use for both health people and those with an immunodeficiency.
+Cordyceps militaris (C. militaris) is a fungus with a long history of widespread use in folk medicine, and its biological and medicinal functions are well studied. A crucial pharmacological effect of C. militaris is immunomodulation. In this review, we catalog the immunomodulatory effects of different extracts of C. militaris, namely total extracts, polysaccharides and cordycepin. Total extracts obtained using water or 50% ethyl alcohol and polysaccharides from C. militaris were discovered to tend to promote type 1 immunity, whereas total extracts obtained using 70-80% ethyl alcohol and cordycepin from C. militaris were more likely to promote type 2 immunity. This article is the first to classify the immunomodulatory effects of different extracts of C. militaris. In addition, we discovered a relationship between different segments or extracts and differing types of immunity. This review can provide the readers a comprehensive understanding on the immunomodulatory effects of the precious folk medicine and guidance on its use for both health people and those with an immunodeficiency.
 
 ### 전문가 메모
 
@@ -284,7 +284,7 @@ Cordyceps militaris (C. militaris) is a fungus with a long history of widespread
 
 ## 원문 초록 (English)
 
-**Summary** — Cordyceps militaris (C. militaris) is a fungus with a long history of widespread use in folk medicine, and its biological and medicinal functions are well studied. A crucial pharmacological effect of C. militaris is immunomodulation. In this review, we catalog the immunomodulatory effects of different extracts of C. militaris, namely total extracts, polysaccharides and cordycepin. Total extracts obtained using water or 50% ethyl alcohol and polysaccharides from C. militaris were discovered to tend to promote type 1 immunity, whereas total extracts obtained using 70–80% ethyl alcohol and cordycepin from C. militaris were more likely to promote type 2 immunity. This article is the first to classify the immunomodulatory effects of different extracts of C. militaris. In addition, we discovered a relationship between different segments or extracts and differing types of immunity. This review can provide the readers a comprehensive understanding on the immunomodulatory effects of the precious folk medicine and guidance on its use for both health people and those with an immunodeficiency.
+**Summary** — Cordyceps militaris (C. militaris) is a fungus with a long history of widespread use in folk medicine, and its biological and medicinal functions are well studied. A crucial pharmacological effect of C. militaris is immunomodulation. In this review, we catalog the immunomodulatory effects of different extracts of C. militaris, namely total extracts, polysaccharides and cordycepin. Total extracts obtained using water or 50% ethyl alcohol and polysaccharides from C. militaris were discovered to tend to promote type 1 immunity, whereas total extracts obtained using 70-80% ethyl alcohol and cordycepin from C. militaris were more likely to promote type 2 immunity. This article is the first to classify the immunomodulatory effects of different extracts of C. militaris. In addition, we discovered a relationship between different segments or extracts and differing types of immunity. This review can provide the readers a comprehensive understanding on the immunomodulatory effects of the precious folk medicine and guidance on its use for both health people and those with an immunodeficiency.
 
 ---
 

@@ -4,7 +4,7 @@ title: β- D -3'-Deoxyadenosine (Cordycepin)
 authors:
 - P. Karthe
 - N. Gautham
-- Anil K. S. Kumar
+- Anil Kumar
 - Seturam Bandacharya Katti
 year: 1997
 journal: Acta Crystallographica Section C Crystal Structure Communications
@@ -53,7 +53,7 @@ tags:
 - **URL:** https://doi.org/10.1107/s0108270197007361
 
 ## Abstract
-In the title compound, C10H13N5O3, the nucleoside adopts an anti conformation with C3′-endo sugar puckering. The gross molecular conformation is similar to those in adenosine and 2′-deoxy­adenosine.
+In the title compound, C10H13N5O3, the nucleoside adopts an anti conformation with C3′-endo sugar puckering. The gross molecular conformation is similar to those in adenosine and 2′-deoxyadenosine.
 
 ## Relevance notes
 Cordycepin-focused; verify species/form vs product

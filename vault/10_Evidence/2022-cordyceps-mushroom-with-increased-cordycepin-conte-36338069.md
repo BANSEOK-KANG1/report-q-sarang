@@ -24,7 +24,7 @@ species: Cordyceps_militaris
 study_type: animal
 evidence_strength: C_animal
 relevance_to_product: direct
-claim_category: immune
+claim_category: other
 risk_flags:
 - disease_language
 - preclinical_only
@@ -55,7 +55,7 @@ tags:
 - **Evidence strength:** C_animal
 - **Species:** Cordyceps_militaris
 - **Compound:** cordycepin
-- **Claim category:** immune
+- **Claim category:** other
 - **Risk flags:** disease_language, preclinical_only
 - **Maps to market:** research_only
 - **Citation status:** needs_legal_review
@@ -64,7 +64,7 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/36338069/
 
 ## Abstract
-Cordyceps militaris is a unique and precious medical fungus in Chinese Cordyceps, which has been widely used as the traditional medicines or as biocontrol agents against pests in China for centuries. Polysaccharides are one of bioactive constituents in Cordyceps militaris with a variety of biological activities, including immunomodulation, antioxidant, anti-tumor, and anti-aging activities, among others. However, natural Cordyceps militaris are very rare and expensive, most of literatures indicated that the polysaccharides were mostly extracted from artificially cultivated fungal fruiting bodies (intracellular polysaccharides) or mycelia fermentation broths (extracellular polysaccharides). Moreover, separation and purification of polysaccharides was a very complicated and cumbersome process. Nevertheless, a large number of polysaccharides were purified and its characterization was elucidated by structure and biological activities. However, the relationship between structure and activity of polysaccharides has not been well established. Therefore, this review detailed the recent advance in several aspects (i.e., extraction, isolation, structure, and bioactivities) of the polysaccharides from fruiting body of Cordyceps militaris. This information could provide theoretical basis for the research on related polysaccharides, and also have important reference value in the field of functional foods and medicine in the future.
+Cordycepin is the major constituent of Cordyceps mushroom (or Cordyceps militaris) with therapeutic potential. Insects are the direct sources of nutrients for Cordyceps in nature. Therefore, optimized condition of Cordyceps cultivation for efficient cordycepin production was explored using six edible insects as substrates. The highest yield of cordycepin was produced by the cultivation on Allomyrina dichotoma and was 34 times that on Bombyx mori pupae. Among insect components, fat content was found to be important for cordycepin production. Especially, a positive correlation was deduced between oleic acid content and cordycepin production. The transcriptional levels of cns1 and cns2, genes involved in cordycepin biosynthesis, were higher in Cordyceps grown on A. dichotoma than on other insects tested. The addition of oleic acid to the substrates increased cordycepin production together with the transcriptional levels of cns1 and cns2. Therefore, Cordyceps with high content of cordycepin can be secured by the cultivation on insects.
 
 ## Relevance notes
 _n/a_
