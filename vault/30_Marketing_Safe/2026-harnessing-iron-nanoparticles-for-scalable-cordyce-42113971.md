@@ -13,7 +13,7 @@ journal: ''
 doi: 10.1080/10826068.2026.2666122
 pmid: '42113971'
 url: https://europepmc.org/article/MED/42113971
-track: compound
+track: militaris
 compound: cordycepin
 species: Cordyceps_militaris
 study_type: animal
@@ -25,7 +25,7 @@ risk_flags:
 - preclinical_only
 maps_to_market: KR_liquor_context
 citation_status: approved
-priority_review: true
+priority_review: false
 jurisdiction_caveats:
 - KR_liquor_no_disease_claims
 - not_HFF_product

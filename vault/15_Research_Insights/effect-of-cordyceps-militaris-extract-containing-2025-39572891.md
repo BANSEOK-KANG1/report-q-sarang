@@ -4,8 +4,8 @@ title: Effect of Cordyceps militaris extract containing cordycepin on the adipog
 title_ko: Effect of Cordyceps(cordyceps) militaris(cordyceps militaris) 추출물 containing
   코디세핀 on the adipogenesis and lipolysis of adipocytes.
 slug: effect-of-cordyceps-militaris-extract-containing-2025-39572891
-record_id: eeef8b19-3109-4d95-bb52-c60e5aa77287
-date: '2026-11-23'
+record_id: 501dd7bc-fba4-4856-b800-1407aa868de4
+date: '2026-12-14'
 year: 2025
 authors:
 - Kazuya Kusama
@@ -39,7 +39,7 @@ tags:
 - cordycepin
 - evidence
 - 제왕충초
-generated: '2026-11-23'
+generated: '2026-12-14'
 visuals:
 - type: figure
   src: /research-figures/effect-of-cordyceps-militaris-extract-containing-2025-39572891/FEB4-15-335-g001.jpg
@@ -108,7 +108,7 @@ api_meta:
   - name: Chemistry
     score: 0.456
     level: 0
-  cited_by_count: 8
+  cited_by_count: 9
   reference_count: 37
   publisher: Wiley
   journal: FEBS open bio
@@ -118,7 +118,7 @@ api_meta:
     europepmc: true
     openalex: true
     crossref: true
-  fetched_at: '2026-11-23'
+  fetched_at: '2026-12-14'
 translations:
   title_ko: Effect of Cordyceps(cordyceps) militaris(cordyceps militaris) 추출물 containing
     코디세핀 on the adipogenesis and lipolysis of adipocytes.

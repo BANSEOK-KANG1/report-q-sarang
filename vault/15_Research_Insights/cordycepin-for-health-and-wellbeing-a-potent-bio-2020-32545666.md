@@ -1,26 +1,26 @@
 ---
 title: 'Cordycepin for Health and Wellbeing: A Potent Bioactive Metabolite of an Entomopathogenic
-  Medicinal Fungus Cordyceps with Its Nutraceutical and Therapeutic Potential'
+  Cordyceps Medicinal Fungus and Its Nutraceutical and Therapeutic Potential.'
 title_ko: '코디세핀 for Health and Wellbeing: A Potent Bioactive 대사산물 of an Entomopathogenic
-  Medicinal Fungus Cordyceps(cordyceps) with Its Nutraceutical and Therapeutic Potential'
+  Cordyceps(cordyceps) Medicinal Fungus and Its Nutraceutical and Therapeutic Potential.'
 slug: cordycepin-for-health-and-wellbeing-a-potent-bio-2020-32545666
-record_id: 268df560-11af-49b2-bd6c-8e338887608b
-date: '2026-12-07'
+record_id: 02ce56e8-cb49-49a8-ad58-bda82a3f5432
+date: '2026-12-14'
 year: 2020
 authors:
 - Syed Amir Ashraf
-- Abd Elmoneim O. Elkhalifa
+- Abd Elmoneim O Elkhalifa
 - Arif Jamal Siddiqui
-- Mitesh B. Patel
+- Mitesh Patel
 - Amir Mahgoub Awadelkareem
 - Mejdi Snoussi
 - Mohammad Saquib Ashraf
 - Mohd Adnan
-- Sibte Syed Hadi
-doi: 10.3390/molecules25122735
+- Sibte Hadi
+doi: 10.3390/molecules24122231
 pmid: '32545666'
 pmcid: PMC7356751
-url: https://doi.org/10.3390/molecules25122735
+url: https://pubmed.ncbi.nlm.nih.gov/32545666/
 study_type: review_narrative
 evidence_strength: F_review_only
 species: unclear
@@ -41,7 +41,7 @@ tags:
 - cordycepin
 - evidence
 - 제왕충초
-generated: '2026-12-07'
+generated: '2026-12-14'
 visuals:
 - type: figure
   src: /research-figures/cordycepin-for-health-and-wellbeing-a-potent-bio-2020-32545666/molecules-25-02735-g005.gif
@@ -83,40 +83,40 @@ api_meta:
   - Dietary Supplements
   concepts:
   - name: Cordycepin
-    score: 0.959
-    level: 2
-  - name: Nutraceutical
-    score: 0.904
+    score: 0.999
     level: 2
   - name: Cordyceps
-    score: 0.672
+    score: 0.58
     level: 2
-  - name: Traditional medicine
-    score: 0.492
-    level: 1
-  - name: Medicine
-    score: 0.424
-    level: 0
-  - name: Pharmacology
-    score: 0.413
-    level: 1
+  - name: Cordyceps militaris
+    score: 0.488
+    level: 3
   - name: Biology
-    score: 0.356
+    score: 0.459
     level: 0
-  cited_by_count: 279
-  reference_count: 146
+  - name: Medicinal fungi
+    score: 0.432
+    level: 3
+  - name: Pharmacology
+    score: 0.428
+    level: 1
+  - name: Computational biology
+    score: 0.362
+    level: 1
+  cited_by_count: 129
+  reference_count: 203
   publisher: MDPI AG
-  journal: Molecules
+  journal: Molecules (Basel, Switzerland)
   oa_status: gold
-  oa_url: https://www.mdpi.com/1420-3049/25/12/2735/pdf?version=1593397764
+  oa_url: https://www.mdpi.com/1420-3049/24/12/2231/pdf?version=1561343851
   apis:
     europepmc: true
     openalex: true
     crossref: true
-  fetched_at: '2026-12-07'
+  fetched_at: '2026-12-14'
 translations:
   title_ko: '코디세핀 for Health and Wellbeing: A Potent Bioactive 대사산물 of an Entomopathogenic
-    Medicinal Fungus Cordyceps(cordyceps) with Its Nutraceutical and Therapeutic Potential'
+    Cordyceps(cordyceps) Medicinal Fungus and Its Nutraceutical and Therapeutic Potential.'
   glossary:
   - en: cordycepin
     ko: 코디세핀
@@ -297,7 +297,7 @@ translations:
 
 ## 한국어 요약
 
-**2020년** 발표된 「Cordycepin for Health and Wellbeing: A Potent Bioactive Metabolite of an Entomopathogenic Medicinal Fungus Cordyceps with Its Nutraceutical and Therapeutic Potential」은(는) **균종 미특정** 및 **코디세핀** 관련 서술적 리뷰입니다. 아래는 원문 초록을 바탕으로 한 **중립적 요약**이며, 제품 효능·효과를 의미하지 않습니다.
+**2020년** 발표된 「Cordycepin for Health and Wellbeing: A Potent Bioactive Metabolite of an Entomopathogenic Cordyceps Medicinal Fungus and Its Nutraceutical and Therapeutic Potential.」은(는) **균종 미특정** 및 **코디세핀** 관련 서술적 리뷰입니다. 아래는 원문 초록을 바탕으로 한 **중립적 요약**이며, 제품 효능·효과를 의미하지 않습니다.
 
 ### 초록 요지
 
@@ -313,13 +313,13 @@ Cordyceps is a rare naturally occurring entomopathogenic fungus usually found at
 
 ## 출처 · 원문
 
-- **제목:** Cordycepin for Health and Wellbeing: A Potent Bioactive Metabolite of an Entomopathogenic Medicinal Fungus Cordyceps with Its Nutraceutical and Therapeutic Potential
+- **제목:** Cordycepin for Health and Wellbeing: A Potent Bioactive Metabolite of an Entomopathogenic Cordyceps Medicinal Fungus and Its Nutraceutical and Therapeutic Potential.
 - **저자:** Syed Amir Ashraf 외 8명
 - **연도:** 2020
-- **저널:** Molecules
-- **DOI:** [10.3390/molecules25122735](https://doi.org/10.3390/molecules25122735)
+- **저널:** Molecules (Basel, Switzerland)
+- **DOI:** [10.3390/molecules24122231](https://doi.org/10.3390/molecules24122231)
 - **PMID:** [32545666](https://pubmed.ncbi.nlm.nih.gov/32545666/)
-- **링크:** https://doi.org/10.3390/molecules25122735
+- **링크:** https://pubmed.ncbi.nlm.nih.gov/32545666/
 
 ## 원문 초록 (English)
 

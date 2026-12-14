@@ -6,7 +6,7 @@ title_ko: Effects of Protease-Hydrolyzed and Cordyceps(cordyceps) militaris(cord
   Energy Metabolism in HCT116 Cells.
 slug: effects-of-protease-hydrolyzed-and-cordyceps-mil-2026-42737309
 record_id: 7253a3ea-658e-429b-b018-99f1bf6b172a
-date: '2026-11-02'
+date: '2026-12-14'
 year: 2026
 authors:
 - Chen B
@@ -42,7 +42,7 @@ tags:
 - cordycepin
 - evidence
 - 제왕충초
-generated: '2026-11-02'
+generated: '2026-12-14'
 visuals: []
 api_meta:
   keywords:
@@ -87,7 +87,7 @@ api_meta:
     europepmc: true
     openalex: true
     crossref: true
-  fetched_at: '2026-11-02'
+  fetched_at: '2026-12-14'
 translations:
   title_ko: Effects of Protease-Hydrolyzed and Cordyceps(cordyceps) militaris(cordyceps
     militaris) -Fermented Sea Cucumber Viscera Hydrolysates on Cellular Function and

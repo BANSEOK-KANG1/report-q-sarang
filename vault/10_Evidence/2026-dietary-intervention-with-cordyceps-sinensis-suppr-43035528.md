@@ -1,24 +1,24 @@
 ---
-record_id: fcc95ab9-f214-4ba0-9b31-dcbb3928ad27
+record_id: 0a8f907c-0ca0-431b-9f81-221e88f1dedf
 title: Dietary intervention with Cordyceps sinensis suppresses pulmonary fibrosis
   via gut-lung axis regulation and TLR4/MyD88/Nrf2 signaling.
 authors:
-- Weifeng Fan
-- Muhammad Majid
-- Yuexiao Lai
-- Wenhui Zeng
-- Hidayat Ullah
-- Zhengming Qian
-- Liting Huang
-- Quanxi Mei
-- Weibo Dai
-- Xia Yuan
-- Xianjing Hu
+- Fan W
+- Majid M
+- Lai Y
+- Zeng W
+- Ullah H
+- Qian Z
+- Huang L
+- Mei Q
+- Dai W
+- Yuan X
+- Hu X.
 year: 2026
-journal: NPJ science of food
-doi: 10.1371/journal.pone.0267093
+journal: ''
+doi: 10.1038/s41538-026-01010-3
 pmid: '43035528'
-url: https://pubmed.ncbi.nlm.nih.gov/43035528/
+url: https://europepmc.org/article/MED/43035528
 track: comparator_sinensis
 compound: cordycepin
 species: Cordyceps_sinensis
@@ -38,8 +38,8 @@ jurisdiction_caveats:
 - disease_language_in_source
 - research_only
 source_apis:
-- pubmed
-full_text_available: false
+- europepmc
+full_text_available: true
 tags:
 - evidence
 - status/needs_legal_review
@@ -59,9 +59,9 @@ tags:
 - **Risk flags:** disease_language, preclinical_only
 - **Maps to market:** research_only
 - **Citation status:** needs_legal_review
-- **DOI:** 10.1371/journal.pone.0267093
+- **DOI:** 10.1038/s41538-026-01010-3
 - **PMID:** 43035528
-- **URL:** https://pubmed.ncbi.nlm.nih.gov/43035528/
+- **URL:** https://europepmc.org/article/MED/43035528
 
 ## Abstract
 Pulmonary fibrosis (PF) is a progressive lung disease driven by inflammation and oxidative stress, with fewer effective therapeutic options. In this study, we investigated Cordyceps sinensis, a traditional edible mushroom, as a potential dietary solution. The ethanolic extract of C. sinensis (CF0), identified as the most biologically active fraction, was subsequently subjected to UPLC-Q-TOF-MS analysis. CF0 revealed a chemically diverse profile enriched in polyphenolic constituents, nucleoside analogs (including cordycepin and adenosine derivatives), sterols, sphingoid bases, and low-molecular-weight compatible solutes. We demonstrate that CF0 significantly inhibits TGF-β1-induced myofibroblast activation in vitro and preserves lung architecture in bleomycin-challenged mice in vivo. At the molecular level, the extract worked two ways: it dampened the inflammatory "fire" (the TLR4/MyD88/NF-κB pathway) and boosted the body's natural antioxidant defense (the Nrf2/HO-1 pathway), thereby protecting lung DNA from damage. Additionally, CF0 restructured the gut microbiota (Akkermansia, Lactobacillus) and restored short-chain fatty acids (SCFAs). This study proposes a chemistry-biology alignment supporting a redox-centric mode of action: polyphenolic motifs and cordycepin directly engage the Keap1-Nrf2 pathway, while gut-derived SCFAs systematically inhibit NF-κB, reinforcing the gut-lung barrier. Collectively, these findings establish C. sinensis as a promising functional food that delivers multi-target anti-fibrotic protection by coordinating redox homeostasis with gut-lung axis regulation.

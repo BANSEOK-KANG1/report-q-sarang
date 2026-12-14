@@ -4,7 +4,7 @@ title: Isolation and chemical characterization of a glucogalactomannan of the me
   mushroom Cordyceps militaris
 authors:
 - Fhernanda Ribeiro Smiderle
-- Guilherme  Lanzi Sassaki
+- Guilherme Lanzi Sassaki
 - Leo J. L. D. Van Griensven
 - Marcello Iacomini
 year: 2013

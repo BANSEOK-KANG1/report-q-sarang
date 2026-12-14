@@ -1,6 +1,6 @@
 # Marketing Evidence Brief — 제왕충초 × 코디세핀
 
-_Generated: 2026-12-07_
+_Generated: 2026-12-14_
 
 > 제왕충초 담금주는 **주류**입니다. 아래 내용은 효능 광고 승인이 아닙니다.
 > 소비자 카피는 법무 검토 후 `citation_status=approved` + `KR_liquor_context`만 사용하세요.
@@ -110,7 +110,7 @@ _Generated: 2026-12-07_
 - **2026** [animal/C_animal] Cordycepin alleviates aluminium chloride-induced neurodevelopmental toxicity in zebrafish embryos by modulating inflammation and Wnt signaling.
   - animal study touching cognitive endpoints (auto-tagged; verify before use).
   - flags: disease_language, preclinical_only
-  - link: https://pubmed.ncbi.nlm.nih.gov/42314834/
+  - link: https://europepmc.org/article/MED/42314834
 
 - **2026** [animal/C_animal] Cordycepin ameliorates bone-fat imbalance in irradiation and microgravity-induced osteoporosis by activating A2BR/cAMP/PKA signaling.
   - animal study touching antioxidant endpoints (auto-tagged; verify before use).
@@ -137,11 +137,6 @@ _Generated: 2026-12-07_
   - flags: none
   - link: https://europepmc.org/article/MED/42699468
 
-- **2026** [review_narrative/F_review_only] Current Evidence of Ergogenic and Post-Exercise Recovery Effects of Dietary Supplementation with &lt;i&gt;Cordyceps militaris&lt;/i&gt; in Humans-A Narrative Review.
-  - review_narrative study touching exercise_performance endpoints (auto-tagged; verify before use).
-  - flags: none
-  - link: https://europepmc.org/article/MED/41829950
-
 - **2026** [animal/C_animal] Deciphering the Potential Mechanism of Cordycepin in Alleviating Ulcerative Colitis via the AKT1 Signaling Pathway: An Integrated Approach Combining Network Pharmacology, Molecular Docking, and Experimental Validation.
   - animal study touching energy_fatigue endpoints (auto-tagged; verify before use).
   - flags: disease_language, preclinical_only
@@ -152,11 +147,16 @@ _Generated: 2026-12-07_
   - flags: disease_language, preclinical_only
   - link: https://europepmc.org/article/MED/42184123
 
+- **2026** [animal/C_animal] Exploration of the potential utilization value in &lt;i&gt;Cordyceps militaris&lt;/i&gt; substrate after industrial cultivation in terms of nutritional and pharmaceutical applications.
+  - animal study touching other endpoints (auto-tagged; verify before use).
+  - flags: preclinical_only
+  - link: https://europepmc.org/article/MED/42444510
+
 ## Stats snapshot
 
-- Total normalized records: **814**
-- research_only: **804**
-- needs_legal_review: **503**
+- Total normalized records: **824**
+- research_only: **814**
+- needs_legal_review: **519**
 - approved liquor-context: **10**
 
 ## See also

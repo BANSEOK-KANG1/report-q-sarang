@@ -3,7 +3,7 @@ title: 'Cordyceps Polysaccharides: A Review of Their Immunomodulatory Effects.'
 title_ko: 'Cordyceps(cordyceps) 다당류s: A Review of Their Immunomodulatory Effects.'
 slug: cordyceps-polysaccharides-a-review-of-their-immu-2024-39519748
 record_id: 71f03648-2c59-4fef-902e-96a3f705584d
-date: '2026-12-07'
+date: '2026-12-14'
 year: 2024
 authors:
 - Liping Chen
@@ -44,7 +44,7 @@ tags:
 - cordycepin
 - evidence
 - 제왕충초
-generated: '2026-12-07'
+generated: '2026-12-14'
 visuals: []
 api_meta:
   keywords:
@@ -87,7 +87,7 @@ api_meta:
   - name: Tumor necrosis factor alpha
     score: 0.475
     level: 2
-  cited_by_count: 30
+  cited_by_count: 29
   reference_count: 45
   publisher: SAGE Publications
   journal: Molecules (Basel, Switzerland)
@@ -97,7 +97,7 @@ api_meta:
     europepmc: true
     openalex: true
     crossref: true
-  fetched_at: '2026-12-07'
+  fetched_at: '2026-12-14'
 translations:
   title_ko: 'Cordyceps(cordyceps) 다당류s: A Review of Their Immunomodulatory Effects.'
   glossary:

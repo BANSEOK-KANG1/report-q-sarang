@@ -1,16 +1,16 @@
 ---
 record_id: bc5b32ae-c044-4ddb-ae8a-f568ee00a561
-title: Morphological Characteristics of Conidiogenesis in Cordyceps militaris.
+title: Morphological Characteristics of Conidiogenesis in Cordyceps militaris
 authors:
 - Bhushan Shrestha
-- Sang-Kuk Han
+- Sang‐Kuk Han
 - Kwon-Sang Yoon
-- Jae-Mo Sung
+- Jae‐Mo Sung
 year: 2005
 journal: Mycobiology
 doi: 10.4489/myco.2005.33.2.069
 pmid: '24049477'
-url: https://pubmed.ncbi.nlm.nih.gov/24049477/
+url: https://doi.org/10.4489/myco.2005.33.2.069
 track: militaris
 compound: cordyceps_extract
 species: Cordyceps_militaris
@@ -28,7 +28,6 @@ jurisdiction_caveats:
 - research_only
 source_apis:
 - openalex
-- pubmed
 full_text_available: false
 tags:
 - evidence
@@ -37,7 +36,7 @@ tags:
 - market/research_only
 ---
 
-# Morphological Characteristics of Conidiogenesis in Cordyceps militaris.
+# Morphological Characteristics of Conidiogenesis in Cordyceps militaris
 
 ## Summary fields
 - **Year:** 2005
@@ -51,7 +50,7 @@ tags:
 - **Citation status:** candidate
 - **DOI:** 10.4489/myco.2005.33.2.069
 - **PMID:** 24049477
-- **URL:** https://pubmed.ncbi.nlm.nih.gov/24049477/
+- **URL:** https://doi.org/10.4489/myco.2005.33.2.069
 
 ## Abstract
 Conidial development of Cordyceps militaris was observed from germinating ascospores and vegetative hyphae through light and scanning electron microscopy (SEM). Ascospores were discharged from fresh specimens of C. militaris in sterile water as well as Sabouraud Dextrose agar plus Yeast Extract (SDAY) plates. We observed ascospore germination and conidial formation periodically. Under submerged condition in sterile water, most part-spores germinated unidirectionally and conidia were developed directly from the tips of germinating hyphae of part-spores within 36 h after ascospore discharge, showing microcyclic conidiation. First-formed conidia were cylindrical or clavate followed by globose and ellipsoidal ones. Germination of ascospores and conidial development were observed on SDAY agar by SEM. Slimy heads of conidia on variously arranged phialides, from solitary to whorl, developed 5 days after ascospore discharge. Besides, two distinct types of conidia, elongated pyriform or cylindrical and globose, were observed in the same slimy heads by SEM. Conidia were shown to be uninucleate with 4,6-diamidino-2-phenylindole staining. Conidiogenous cells were more slender than vegetative hyphae, having attenuated tips. Microcyclic conidiation, undifferentiated conidiogenous hyphae (phialides), polymorphic conidia and solitary, opposite to whorled type of phialidic arrangement are reported here as the characteristic features of asexual stage of C. militaris, which can be distinguished from other Cordyceps species.

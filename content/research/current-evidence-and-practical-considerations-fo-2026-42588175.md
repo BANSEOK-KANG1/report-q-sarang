@@ -7,7 +7,7 @@ title_ko: 'Current Evidence and Practical Considerations for Adaptogen Use in Ex
   Review.'
 slug: current-evidence-and-practical-considerations-fo-2026-42588175
 record_id: c641cd79-9f0d-4d89-a268-c7e84e6a36aa
-date: '2026-12-07'
+date: '2026-12-14'
 year: 2026
 authors:
 - Książek A.
@@ -35,7 +35,7 @@ tags:
 - cordycepin
 - evidence
 - 제왕충초
-generated: '2026-12-07'
+generated: '2026-12-14'
 visuals: []
 api_meta:
   keywords:
@@ -95,7 +95,7 @@ api_meta:
     europepmc: true
     openalex: true
     crossref: true
-  fetched_at: '2026-12-07'
+  fetched_at: '2026-12-14'
 translations:
   title_ko: 'Current Evidence and Practical Considerations for Adaptogen Use in Exercise
     Recovery, Training Adaptation, and Exercise Performance in Athletes: A Narrative
