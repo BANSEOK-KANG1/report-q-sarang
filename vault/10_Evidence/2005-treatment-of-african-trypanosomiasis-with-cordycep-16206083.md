@@ -1,21 +1,21 @@
 ---
 record_id: 716c1bdf-28eb-4788-b674-e015a473218c
-title: Treatment of African Trypanosomiasis with Cordycepin and Adenosine Deaminase
-  Inhibitors in a Mouse Model
+title: Treatment of African trypanosomiasis with cordycepin and adenosine deaminase
+  inhibitors in a mouse model.
 authors:
-- Martín E. Rottenberg
+- Martin E Rottenberg
 - Willias Masocha
 - Marcela Ferella
 - Fabricio Petitto-Assis
 - Hiro Goto
 - Krister Kristensson
-- Ronald P. McCaffrey
+- Ronald McCaffrey
 - Hans Wigzell
 year: 2005
-journal: The Journal of Infectious Diseases
+journal: The Journal of infectious diseases
 doi: 10.1086/496896
 pmid: '16206083'
-url: https://doi.org/10.1086/496896
+url: https://pubmed.ncbi.nlm.nih.gov/16206083/
 track: compound
 compound: cordycepin
 species: unclear
@@ -36,6 +36,7 @@ jurisdiction_caveats:
 - research_only
 source_apis:
 - openalex
+- pubmed
 full_text_available: false
 tags:
 - evidence
@@ -44,7 +45,7 @@ tags:
 - market/research_only
 ---
 
-# Treatment of African Trypanosomiasis with Cordycepin and Adenosine Deaminase Inhibitors in a Mouse Model
+# Treatment of African trypanosomiasis with cordycepin and adenosine deaminase inhibitors in a mouse model.
 
 ## Summary fields
 - **Year:** 2005
@@ -58,7 +59,7 @@ tags:
 - **Citation status:** needs_legal_review
 - **DOI:** 10.1086/496896
 - **PMID:** 16206083
-- **URL:** https://doi.org/10.1086/496896
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/16206083/
 
 ## Abstract
 There is an urgent need to discontinue the use of highly toxic compounds still in use for treatment of the encephalitic stage of human African trypanosomiasis (HAT). We show here that intraperitoneal injection of the adenosine analogue cordycepin (3'-deoxyadenosine), together with an adenosine deaminase (ADA) inhibitor (coformycin or deoxycoformycin), cures Trypanosoma brucei brucei infection in mice. Treatment was also effective at a stage when the trypanosomes had penetrated into the brain parenchyma, as determined by double immunolabeling of parasites and cerebral vessel endothelial cells in brain sections. At this stage, the parasites were eliminated not only from the blood but also from the brain parenchyma. In parallel with the elimination of parasites, in treated mice, the number of CD45+ inflammatory cells in the brain parenchyma was reduced. Treatment was not immunosuppressive. In vitro incubation with cordycepin reduced the growth of T. brucei brucei and T. cruzi, as well as Leishmania major and L. amazonensis. Administration of cordycepin plus deoxycofomycin to T. cruzi-infected mice also significantly reduced parasitemia. Accordingly, we propose nucleoside analogues resistant to ADA as candidates for treatment of late-stage HAT.

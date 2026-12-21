@@ -1,7 +1,7 @@
 ---
 title: 제왕충초가 가리키는 균류 — Cordyceps militaris를 먼저 기억하는 이유
 slug: cordyceps-militaris-basics
-date: '2026-12-14'
+date: '2026-12-21'
 brand: 큐사랑
 product: 제왕충초 담금주
 category: education
@@ -20,7 +20,7 @@ tags:
 - cordycepin
 - 제왕충초
 - 큐사랑
-generated: '2026-12-14'
+generated: '2026-12-21'
 ---
 
 # 제왕충초가 가리키는 균류 — Cordyceps militaris를 먼저 기억하는 이유
@@ -63,8 +63,8 @@ generated: '2026-12-14'
 
 아래는 성분·균류를 **연구 주제**로 다루는 학술 문헌입니다. 제품의 효능을 설명하거나 보장하는 근거가 아닙니다.
 
+- 2027 · [Harnessing iron nanoparticles for scalable cordycepin and adenosine production in Cordyceps militaris.](https://europepmc.org/article/MED/42113971)
 - 2026 · [Exploration of the potential utilization value in Cordyceps militaris substrate after industrial cultivation in terms of nutritional and pharmaceutical applications.](https://europepmc.org/article/MED/42444510)
-- 2026 · [Harnessing iron nanoparticles for scalable cordycepin and adenosine production in Cordyceps militaris.](https://europepmc.org/article/MED/42113971)
 
 
 ## 이 시리즈 이어서 읽기

@@ -4,7 +4,7 @@ title: 'Bioactive principles from Cordyceps sinensis: A potent food supplement â
   review'
 authors:
 - M. G. Shashidhar
-- P. Giridhar
+- Parvatam Giridhar
 - Kadimi Udaya Sankar
 - B. Manohar
 year: 2013

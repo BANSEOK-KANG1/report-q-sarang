@@ -5,7 +5,7 @@ title: 'Culture conditions for production of biomass, adenosine, and cordycepin 
 authors:
 - Manohar Balaraman
 - ShashidharM Ghatnur
-- P. Giridhar
+- Parvatam Giridhar
 year: 2015
 journal: Pharmacognosy Magazine
 doi: 10.4103/0973-1296.168946

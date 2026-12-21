@@ -1,18 +1,18 @@
 ---
 record_id: 25b6b0ae-b4c2-4f38-84d0-68f77d824bb0
-title: 'Cordycepin: Selective Growth Inhibitor Derived from Liquid Culture of Cordyceps
-  m ilitaris against Clostridium spp.'
+title: 'Cordycepin: selective growth inhibitor derived from liquid culture of Cordyceps
+  militaris against Clostridium spp.'
 authors:
-- Young‐Joon Ahn
-- Suck-Joon Park
-- Sang‐Gil Lee
-- Sang-Cheol Shin
-- Don‐Ha Choi
+- Y J Ahn
+- S J Park
+- S G Lee
+- S C Shin
+- D H Choi
 year: 2000
-journal: Journal of Agricultural and Food Chemistry
+journal: Journal of agricultural and food chemistry
 doi: 10.1021/jf990862n
 pmid: '10898616'
-url: https://doi.org/10.1021/jf990862n
+url: https://pubmed.ncbi.nlm.nih.gov/10898616/
 track: compound
 compound: cordycepin
 species: Cordyceps_militaris
@@ -32,6 +32,7 @@ jurisdiction_caveats:
 - research_only
 source_apis:
 - openalex
+- pubmed
 full_text_available: false
 tags:
 - evidence
@@ -40,7 +41,7 @@ tags:
 - market/research_only
 ---
 
-# Cordycepin: Selective Growth Inhibitor Derived from Liquid Culture of Cordyceps m ilitaris against Clostridium spp.
+# Cordycepin: selective growth inhibitor derived from liquid culture of Cordyceps militaris against Clostridium spp.
 
 ## Summary fields
 - **Year:** 2000
@@ -54,7 +55,7 @@ tags:
 - **Citation status:** needs_legal_review
 - **DOI:** 10.1021/jf990862n
 - **PMID:** 10898616
-- **URL:** https://doi.org/10.1021/jf990862n
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/10898616/
 
 ## Abstract
 The growth responses of nine human intestinal bacteria to liquid culture of Cordyceps militaris Link. Pt. (Ascomycotina: Clavicipitaceae) collected from a pupa of Bombyx mori L. (Lepidoptera: Bombycidae) were examined using spectrophotometric and impregnated paper disk methods and compared to those of tetracycline and chloramphenicol, as well as those of Coptis japonica root-derived berberine chloride. The biologically active constituent of the cultures was characterized as cordycepin (3'-deoxyadenosine) by spectroscopic analysis. This compound revealed potent growth-inhibiting activity toward Clostridium paraputrificum and Clostridium perfringens at 10 microgram/disk without adverse effects on the growth of Bifidobacterium bifidum, Bifidobacterium breve, Bifidobacterium longum, Bifidobacterium adolescentis, Lactobacillus acidophilus, and Lactobacillus casei, whereas tetracycline and chloramphenicol inhibited the growth of these lactic acid-producing bacteria, clostridia and Escherichia coli. However, C. militaris-derived materials revealed no growth stimulation on the bifidobacteria and lactobacilli. These results may be an indication of at least one of the pharmacological actions of C. militaris. As a naturally occurring antibacterial agent, cordycepin could be useful as a new preventive agent against various diseases caused by clostridia.

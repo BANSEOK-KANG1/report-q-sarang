@@ -4,7 +4,7 @@ title: Anticancer, antibacterial and antioxidant activities of Cordyceps militar
 authors:
 - Madhavi Joshi
 - Anand Sagar
-- Shamsher S. Kanwar
+- Shamsher Singh Kanwar
 - Sukhdev Singh
 year: 2019
 journal: Indian Journal of Experimental Biology

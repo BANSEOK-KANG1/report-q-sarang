@@ -51,7 +51,7 @@ tags:
 - **URL:** https://openalex.org/W2360043266
 
 ## Abstract
-Cordycepin is one of the effective contents in Cordyceps Sinensis . This paper adopted HPLC technique to determine the Cordycepin in \%Cordyceps Barnessii\% Thwaites and \%Cordyceps Sinensis\%.The result is that the Cordycepin of \%Cordyceps Barnessii\% Thwaites (392 mg/100g) is higher than the Cordycepin of \%Cordyceps Sinensis\% (332 mg/100g).The medical use of \%Cordyceps Barnessii\% Thwaite in this respect is better than \%Cordyceps Sinensis\%.
+Cordycepin is one of the effective contents in Cordyceps Sinensis . This paper adopted HPLC technique to determine the Cordycepin in \%Cordyceps Barnessii\% Thwaites and \%Cordyceps Sinensis\%.The result is that the Cordycepin of \%Cordyceps Barnessii\% Thwaites (39.2 mg/100g) is higher than the Cordycepin of \%Cordyceps Sinensis\% (33.2 mg/100g).The medical use of \%Cordyceps Barnessii\% Thwaite in this respect is better than \%Cordyceps Sinensis\%.
 
 ## Relevance notes
 Comparator species / Cs-4 — do not equate to C. militaris cordycepin product

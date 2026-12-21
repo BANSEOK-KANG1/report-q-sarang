@@ -4,8 +4,8 @@ title: Effect of cordycepin purified from Cordyceps militaris on Th1 and Th2 cyt
 title_ko: Effect of 코디세핀 purified from Cordyceps(cordyceps) militaris(cordyceps militaris)
   on Th1 and Th2 cytokines in mouse splenocytes.
 slug: effect-of-cordycepin-purified-from-cordyceps-mil-2012-22713995
-record_id: 0f5fec97-e1dd-40e7-b1ea-acf1dbef3903
-date: '2026-11-09'
+record_id: 99aeafa2-c298-46be-ab71-0c1ee0df1032
+date: '2026-12-21'
 year: 2012
 authors:
 - Min-Ho Jeong
@@ -44,7 +44,7 @@ tags:
 - cordycepin
 - evidence
 - 제왕충초
-generated: '2026-11-09'
+generated: '2026-12-21'
 visuals: []
 api_meta:
   keywords: []
@@ -85,7 +85,7 @@ api_meta:
   - name: Immune system
     score: 0.432
     level: 2
-  cited_by_count: 34
+  cited_by_count: 36
   reference_count: 0
   publisher: Korean Society for Microbiology and Biotechnology
   journal: Journal of microbiology and biotechnology
@@ -95,7 +95,7 @@ api_meta:
     europepmc: true
     openalex: true
     crossref: true
-  fetched_at: '2026-11-09'
+  fetched_at: '2026-12-21'
 translations:
   title_ko: Effect of 코디세핀 purified from Cordyceps(cordyceps) militaris(cordyceps
     militaris) on Th1 and Th2 cytokines in mouse splenocytes.

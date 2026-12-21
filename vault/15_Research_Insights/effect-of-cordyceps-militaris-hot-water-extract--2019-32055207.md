@@ -4,8 +4,8 @@ title: Effect of Cordyceps militaris Hot Water Extract on Immunomodulation-assoc
 title_ko: Effect of Cordyceps(cordyceps) militaris(cordyceps militaris) Hot Water
   추출물 on Immunomodulation-associated Gene Expression in Broilers, Gallus gallus.
 slug: effect-of-cordyceps-militaris-hot-water-extract--2019-32055207
-record_id: bcc3b372-edf1-48ff-bd89-089c88fc9d08
-date: '2026-12-07'
+record_id: ec16a4ec-ac43-46b3-ba71-100ac629c876
+date: '2026-12-21'
 year: 2019
 authors:
 - Yeong-Hsiang Cheng
@@ -37,28 +37,8 @@ tags:
 - cordycepin
 - evidence
 - 제왕충초
-generated: '2026-12-07'
-visuals:
-- type: figure
-  src: /research-figures/effect-of-cordyceps-militaris-hot-water-extract--2019-32055207/jpsa-56-128-g005.gif
-  caption: 원문 Figure (jpsa-56-128-g005) — Europe PMC OA
-  source: europepmc
-  filename: jpsa-56-128-g005.gif
-- type: figure
-  src: /research-figures/effect-of-cordyceps-militaris-hot-water-extract--2019-32055207/jpsa-56-128-g004.gif
-  caption: 원문 Figure (jpsa-56-128-g004) — Europe PMC OA
-  source: europepmc
-  filename: jpsa-56-128-g004.gif
-- type: figure
-  src: /research-figures/effect-of-cordyceps-militaris-hot-water-extract--2019-32055207/jpsa-56-128-g002.jpg
-  caption: 원문 Figure (jpsa-56-128-g002) — Europe PMC OA
-  source: europepmc
-  filename: jpsa-56-128-g002.jpg
-- type: figure
-  src: /research-figures/effect-of-cordyceps-militaris-hot-water-extract--2019-32055207/jpsa-56-128-g005.jpg
-  caption: 원문 Figure (jpsa-56-128-g005) — Europe PMC OA
-  source: europepmc
-  filename: jpsa-56-128-g005.jpg
+generated: '2026-12-21'
+visuals: []
 api_meta:
   keywords:
   - Broiler
@@ -101,7 +81,7 @@ api_meta:
     europepmc: true
     openalex: true
     crossref: true
-  fetched_at: '2026-12-07'
+  fetched_at: '2026-12-21'
 translations:
   title_ko: Effect of Cordyceps(cordyceps) militaris(cordyceps militaris) Hot Water
     추출물 on Immunomodulation-associated Gene Expression in Broilers, Gallus gallus.

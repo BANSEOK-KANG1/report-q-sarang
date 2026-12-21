@@ -12,7 +12,7 @@ authors:
 - Michele Rorato Sagrillo
 - Manuela B. Sangoi
 - Rafael Noal Moresco
-- Ricardo E. Mendes
+- Ricardo Evandro Mendes
 - Paulo Henrique Exterchoter Weiss
 - Luiz Cláudio Miletti
 - Sílvia González Monteiro

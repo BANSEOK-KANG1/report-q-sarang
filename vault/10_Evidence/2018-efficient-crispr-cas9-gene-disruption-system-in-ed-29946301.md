@@ -17,13 +17,14 @@ doi: 10.3892/etm.2016.3536
 pmid: '29946301'
 url: https://pubmed.ncbi.nlm.nih.gov/29946301/
 track: militaris
-compound: cordycepin
+compound: unclear
 species: Cordyceps_militaris
-study_type: unclear
-evidence_strength: F_review_only
-relevance_to_product: direct
-claim_category: antioxidant
-risk_flags: []
+study_type: animal
+evidence_strength: C_animal
+relevance_to_product: partial
+claim_category: other
+risk_flags:
+- preclinical_only
 maps_to_market: research_only
 citation_status: candidate
 priority_review: false
@@ -37,7 +38,7 @@ full_text_available: false
 tags:
 - evidence
 - status/candidate
-- study/unclear
+- study/animal
 - market/research_only
 ---
 
@@ -45,12 +46,12 @@ tags:
 
 ## Summary fields
 - **Year:** 2018
-- **Study type:** unclear
-- **Evidence strength:** F_review_only
+- **Study type:** animal
+- **Evidence strength:** C_animal
 - **Species:** Cordyceps_militaris
-- **Compound:** cordycepin
-- **Claim category:** antioxidant
-- **Risk flags:** none
+- **Compound:** unclear
+- **Claim category:** other
+- **Risk flags:** preclinical_only
 - **Maps to market:** research_only
 - **Citation status:** candidate
 - **DOI:** 10.3892/etm.2016.3536
@@ -58,7 +59,7 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/29946301/
 
 ## Abstract
-There is currently much interest in finding new phytochemicals among plants and fungi as nature-based alternatives to replace problematic herbicides such as glyphosate, which are preferentially used in agricultural production n. We discovered striking herbicidal potency in Cordyceps militaris (L.) and identified cordycepin as its principal plant growth inhibitor. Cordycepin obtained as an ethyl acetate extract was subjected to column chromatography and evaluated for its bioassay-guided phytotoxic capacity against Raphanus sativus (radish), showing a maximum inhibition on germination and growth of radish (IC50 = 0.052-0.078 mg/mL). Gas chromatography-mass spectrometry (GC-MS) (m/z: 251.2) and liquid chromatography-electrospray ionization-mass spectrometry (LC-ESI-MS) ([M + Na]+ m/z: 274.1; [M + H]+ m/z: 252.1) analyses confirmed cordycepin as the major component of the tested column fraction (55.38%). At 0.04 mg/mL, cordycepin showed 3.8-5.9- and 3.3-3.7-fold greater inhibition of the germination and growth of radish than benzoic acid (BA) and glyphosate, respectively. Compared with BA, isolated cordycepin reduced plant chlorophyll and carotenoid contents (2.0-9.5 -fold), while proline, total phenolic and total flavonoid contents were increased 1.2-1.8-fold. Finally, cordycepin promoted electrolyte leakage and malondialdehyde accumulation in radish aerial parts. Thus, cordycepin successfully isolated from Cordyceps militaris is a highly potent plant growth inhibitor with pending worldwide patent and may become a potential plant-based novel alternative to the disputed glyphosate.
+Cordyceps militaris is a well-known edible medicinal mushroom in East Asia that contains abundant and diverse bioactive compounds. Since traditional genome editing systems in C. militaris were inefficient and complicated, here, we show that the codon-optimized cas9, which was used with the newly reported promoter Pcmlsm3 and terminator Tcmura3, was expressed. Furthermore, with the help of the negative selection marker ura3, a CRISPR-Cas9 system that included the Cas9 DNA endonuclease, RNA presynthesized in vitro and a single-strand DNA template efficiently generated site-specific deletion and insertion. This is the first report of a CRISPR-Cas9 system in C. militaris, and it could accelerate the genome reconstruction of C. militaris to meet the need for rapid development in the fungi industry.
 
 ## Relevance notes
 _n/a_

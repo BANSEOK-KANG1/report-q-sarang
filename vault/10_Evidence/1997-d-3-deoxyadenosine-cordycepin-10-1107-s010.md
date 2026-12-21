@@ -1,6 +1,6 @@
 ---
 record_id: ecee6e41-91d2-416d-97d8-d93a8d2818e9
-title: β- D -3'-Deoxyadenosine (Cordycepin)
+title: β-D-3'-Deoxyadenosine (Cordycepin)
 authors:
 - P. Karthe
 - N. Gautham
@@ -36,7 +36,7 @@ tags:
 - market/research_only
 ---
 
-# β- D -3'-Deoxyadenosine (Cordycepin)
+# β-D-3'-Deoxyadenosine (Cordycepin)
 
 ## Summary fields
 - **Year:** 1997

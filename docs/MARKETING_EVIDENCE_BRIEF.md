@@ -1,6 +1,6 @@
 # Marketing Evidence Brief — 제왕충초 × 코디세핀
 
-_Generated: 2026-12-14_
+_Generated: 2026-12-21_
 
 > 제왕충초 담금주는 **주류**입니다. 아래 내용은 효능 광고 승인이 아닙니다.
 > 소비자 카피는 법무 검토 후 `citation_status=approved` + `KR_liquor_context`만 사용하세요.
@@ -13,15 +13,15 @@ _Generated: 2026-12-14_
 
 ## Approved liquor-context citations
 
-### 2026 — Exploration of the potential utilization value in &lt;i&gt;Cordyceps militaris&lt;/i&gt; substrate after industrial cultivation in terms of nutritional and pharmaceutical applications.
+### 2027 — Harnessing iron nanoparticles for scalable cordycepin and adenosine production in &lt;i&gt;Cordyceps militaris&lt;/i&gt;.
 - Strength: `C_animal` | Type: `animal`
-- DOI: 10.1177/00368504261467525 | PMID: 42444510
+- DOI: 10.1080/10826068.2026.2666122 | PMID: 42113971
 - Allowed: Cordycepin is a compound studied in Cordyceps militaris / Cordyceps spp.; academic literature reports related research. (Not a disease-treatment claim; not for liquor efficacy advertising.)
 - Prohibited: Do not claim treatment/prevention/cure of disease; do not claim immune boost, fatigue recovery, anticancer effect, FDA/MFDS efficacy approval for liquor.
 
-### 2026 — Harnessing iron nanoparticles for scalable cordycepin and adenosine production in &lt;i&gt;Cordyceps militaris&lt;/i&gt;.
+### 2026 — Exploration of the potential utilization value in &lt;i&gt;Cordyceps militaris&lt;/i&gt; substrate after industrial cultivation in terms of nutritional and pharmaceutical applications.
 - Strength: `C_animal` | Type: `animal`
-- DOI: 10.1080/10826068.2026.2666122 | PMID: 42113971
+- DOI: 10.1177/00368504261467525 | PMID: 42444510
 - Allowed: Cordycepin is a compound studied in Cordyceps militaris / Cordyceps spp.; academic literature reports related research. (Not a disease-treatment claim; not for liquor efficacy advertising.)
 - Prohibited: Do not claim treatment/prevention/cure of disease; do not claim immune boost, fatigue recovery, anticancer effect, FDA/MFDS efficacy approval for liquor.
 
@@ -122,11 +122,6 @@ _Generated: 2026-12-14_
   - flags: disease_language
   - link: https://europepmc.org/article/MED/42492235
 
-- **2026** [animal/C_animal] Cordycepin attenuates diabetic nephropathy by dual-pathway activation of TFEB to restore autophagy and ameliorate podocyte injury.
-  - animal study touching other endpoints (auto-tagged; verify before use).
-  - flags: disease_language, preclinical_only
-  - link: https://europepmc.org/article/MED/42322973
-
 - **2026** [animal/C_animal] Cordycepin attenuates nicotine-induced behavioral sensitization through inhibition of NF-κB signaling in rats.
   - animal study touching antioxidant endpoints (auto-tagged; verify before use).
   - flags: disease_language, preclinical_only
@@ -152,11 +147,16 @@ _Generated: 2026-12-14_
   - flags: preclinical_only
   - link: https://europepmc.org/article/MED/42444510
 
+- **2026** [animal/C_animal] Fermentation technology of Ganoderma lucidum and Cordyceps militaris: advances in process optimization, bioactive compound transformation, and functional food development.
+  - animal study touching other endpoints (auto-tagged; verify before use).
+  - flags: preclinical_only
+  - link: https://europepmc.org/article/MED/42720424
+
 ## Stats snapshot
 
-- Total normalized records: **824**
-- research_only: **814**
-- needs_legal_review: **519**
+- Total normalized records: **815**
+- research_only: **805**
+- needs_legal_review: **509**
 - approved liquor-context: **10**
 
 ## See also
